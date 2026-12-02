@@ -1,0 +1,18 @@
+doc_id: promocao-a-classe-d-titular-da-carreira-do-magiste-a1c122c6
+source:
+  type: docx
+  size_bytes: 38798
+  source_path: Manual do Servidor/Manual do Servidor/PROMOÇÃO À CLASSE D TITULAR DA
+    CARREIRA DO MAGISTÉ.docx
+  path: Manual do Servidor/Manual do Servidor/PROMOÇÃO À CLASSE D TITULAR DA CARREIRA
+    DO MAGISTÉ.docx
+  sha256: a1c122c683365f5266b634a47b6098a9a3268ab6368f638ad775fa2b74b501a2
+  filename: PROMOÇÃO À CLASSE D TITULAR DA CARREIRA DO MAGISTÉ.docx
+  ext: .docx
+num_chunks: 9
+chunks_file: ../chunks/promocao-a-classe-d-titular-da-carreira-do-magiste-a1c122c6.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:31+00:00'

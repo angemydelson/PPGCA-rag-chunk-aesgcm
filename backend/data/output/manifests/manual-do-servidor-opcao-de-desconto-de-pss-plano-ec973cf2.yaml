@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-opcao-de-desconto-de-pss-plano-ec973cf2
+source:
+  type: docx
+  size_bytes: 38401
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  OPÇÃO DE
+    DESCONTO DE PSS PLANO.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  OPÇÃO DE DESCONTO
+    DE PSS PLANO.docx
+  sha256: ec973cf22328e4fd5c9a730285772a3cff8c046e88b566421170bdcbe278a2d4
+  filename: MANUAL DO SERVIDOR  OPÇÃO DE DESCONTO DE PSS PLANO.docx
+  ext: .docx
+num_chunks: 6
+chunks_file: ../chunks/manual-do-servidor-opcao-de-desconto-de-pss-plano-ec973cf2.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:29+00:00'

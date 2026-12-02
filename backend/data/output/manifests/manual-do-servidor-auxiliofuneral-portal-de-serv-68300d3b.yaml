@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-auxiliofuneral-portal-de-serv-68300d3b
+source:
+  type: docx
+  size_bytes: 38525
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOFUNERAL  Portal
+    de Serv.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOFUNERAL  Portal
+    de Serv.docx
+  sha256: 68300d3b9be175d33c1e08c1c436d3f871a3940ae6fbd23a84e0b99ca4534080
+  filename: MANUAL DO SERVIDOR  AUXÍLIOFUNERAL  Portal de Serv.docx
+  ext: .docx
+num_chunks: 9
+chunks_file: ../chunks/manual-do-servidor-auxiliofuneral-portal-de-serv-68300d3b.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:26+00:00'

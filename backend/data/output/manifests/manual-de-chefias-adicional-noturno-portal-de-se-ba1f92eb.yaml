@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-adicional-noturno-portal-de-se-ba1f92eb
+source:
+  type: docx
+  size_bytes: 38641
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ADICIONAL NOTURNO  Portal
+    de Se.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ADICIONAL NOTURNO  Portal
+    de Se.docx
+  sha256: ba1f92eb8bc0c0c43f80def86d0bcb689fbd860e147dab18307aa9fff59ac638
+  filename: MANUAL DE CHEFIAS  ADICIONAL NOTURNO  Portal de Se.docx
+  ext: .docx
+num_chunks: 7
+chunks_file: ../chunks/manual-de-chefias-adicional-noturno-portal-de-se-ba1f92eb.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:22+00:00'

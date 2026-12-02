@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-licenca-por-motivo-de-casament-2c664f25
+source:
+  type: docx
+  size_bytes: 37978
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR
+    MOTIVO DE CASAMENT.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR MOTIVO
+    DE CASAMENT.docx
+  sha256: 2c664f258b28413a33daa7a8a68208339fd0ff4854a1cf7d0c734631a50d53db
+  filename: MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE CASAMENT.docx
+  ext: .docx
+num_chunks: 3
+chunks_file: ../chunks/manual-do-servidor-licenca-por-motivo-de-casament-2c664f25.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:29+00:00'

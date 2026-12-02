@@ -1,0 +1,17 @@
+doc_id: manual-de-chefias-exames-medicos-periodicos-port-efc0b645
+source:
+  type: docx
+  size_bytes: 37854
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  EXAMES MÉDICOS
+    PERIÓDICOS  Port.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  EXAMES MÉDICOS PERIÓDICOS  Port.docx
+  sha256: efc0b6455db5bb2a4736a4c84a74ce2f6ddc19a2684e41fc150b21695ba7942f
+  filename: MANUAL DE CHEFIAS  EXAMES MÉDICOS PERIÓDICOS  Port.docx
+  ext: .docx
+num_chunks: 3
+chunks_file: ../chunks/manual-de-chefias-exames-medicos-periodicos-port-efc0b645.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

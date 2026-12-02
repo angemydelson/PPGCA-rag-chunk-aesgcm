@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-atividade-esporadica-docente-e-7d793a11
+source:
+  type: docx
+  size_bytes: 37133
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ATIVIDADE
+    ESPORÁDICA DOCENTE E.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ATIVIDADE ESPORÁDICA
+    DOCENTE E.docx
+  sha256: 7d793a11fcfab68d020b968afe3e7d5e2aad1c5676097d07ee9abba8afbb0655
+  filename: MANUAL DO SERVIDOR  ATIVIDADE ESPORÁDICA DOCENTE E.docx
+  ext: .docx
+num_chunks: 1
+chunks_file: ../chunks/manual-do-servidor-atividade-esporadica-docente-e-7d793a11.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:26+00:00'

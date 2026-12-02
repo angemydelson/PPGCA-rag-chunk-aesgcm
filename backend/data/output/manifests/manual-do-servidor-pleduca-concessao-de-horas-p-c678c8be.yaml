@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-pleduca-concessao-de-horas-p-c678c8be
+source:
+  type: docx
+  size_bytes: 39930
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLEDUCA  CONCESSÃO
+    DE HORAS  P.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLEDUCA  CONCESSÃO
+    DE HORAS  P.docx
+  sha256: c678c8bef06729c0f181cd6e38ffeaac17ba2b3c1f59b46eefc47b51aaecb1ea
+  filename: MANUAL DO SERVIDOR  PLEDUCA  CONCESSÃO DE HORAS  P.docx
+  ext: .docx
+num_chunks: 22
+chunks_file: ../chunks/manual-do-servidor-pleduca-concessao-de-horas-p-c678c8be.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:30+00:00'

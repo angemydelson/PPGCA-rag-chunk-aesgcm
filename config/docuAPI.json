@@ -1,0 +1,85 @@
+{
+  "base_url": "http://localhost:5000",
+  "description": "API para busca inteligente e chat com IA sobre documentos da UFFS",
+  "endpoints": {
+    "GET /health": {
+      "curl_example": "curl http://localhost:5000/health",
+      "description": "Verificar status do sistema"
+    },
+    "GET /sessions/{id}": {
+      "curl_example": "curl http://localhost:5000/sessions/session-uuid-here",
+      "description": "Recuperar sessão com histórico completo"
+    },
+    "GET /stats": {
+      "curl_example": "curl http://localhost:5000/stats",
+      "description": "Obter estatísticas do sistema"
+    },
+    "GET /users/{id}/sessions": {
+      "curl_example": "curl http://localhost:5000/users/user123/sessions?limit=10",
+      "description": "Listar sessões de um usuário"
+    },
+    "POST /chat": {
+      "curl_example": "curl -X POST http://localhost:5000/chat \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"message\": \"Como funciona a LGPD na UFFS?\", \"session_id\": \"session-uuid\"}' ",
+      "description": "Chat com IA usando RAG com contexto de sessão (precisa de GEMINI_API_KEY)",
+      "example_request": {
+        "context_chunks": 5,
+        "message": "Como alterar a natureza de um documento na Mesa Virtual?",
+        "session_id": "opcional-para-contexto"
+      }
+    },
+    "POST /search": {
+      "curl_example": "curl -X POST http://localhost:5000/search \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"query\": \"processo administrativo\", \"top_k\": 3}' ",
+      "description": "Buscar documentos similares usando embeddings",
+      "example_request": {
+        "filters": {},
+        "query": "processo administrativo mesa virtual",
+        "top_k": 5
+      }
+    },
+    "POST /sessions": {
+      "curl_example": "curl -X POST http://localhost:5000/sessions \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"user_id\": \"user123\", \"title\": \"Nova conversa\"}' ",
+      "description": "Criar nova sessão de chat (precisa de MONGODB_URI)",
+      "example_request": {
+        "title": "Dúvidas sobre Mesa Virtual",
+        "user_id": "user123"
+      }
+    }
+  },
+  "setup": {
+    "environment_variables": {
+      "GEMINI_API_KEY": "Chave da API do Google Gemini (obrigatória para /chat)",
+      "MONGODB_URI": "URI de conexão do MongoDB Atlas (obrigatória para sessões)"
+    },
+    "postman_examples": {
+      "chat": {
+        "body": "{\"message\": \"Como tramitar um processo administrativo?\", \"session_id\": \"{{session_id}}\"}",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "method": "POST",
+        "url": "{{base_url}}/chat"
+      },
+      "create_session": {
+        "body": "{\"user_id\": \"user123\", \"title\": \"Nova conversa\"}",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "method": "POST",
+        "url": "{{base_url}}/sessions"
+      },
+      "get_session": {
+        "method": "GET",
+        "url": "{{base_url}}/sessions/{{session_id}}"
+      },
+      "search": {
+        "body": "{\"query\": \"mesa virtual\", \"top_k\": 3}",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "method": "POST",
+        "url": "{{base_url}}/search"
+      }
+    }
+  },
+  "title": "📚 API do Sistema de RAG - UFFS Documentos"
+}

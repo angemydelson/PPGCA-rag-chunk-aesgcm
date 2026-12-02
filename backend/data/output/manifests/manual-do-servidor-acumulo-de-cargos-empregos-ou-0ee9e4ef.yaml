@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-acumulo-de-cargos-empregos-ou-0ee9e4ef
+source:
+  type: docx
+  size_bytes: 39381
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ACÚMULO DE
+    CARGOS EMPREGOS OU .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ACÚMULO DE CARGOS
+    EMPREGOS OU .docx
+  sha256: 0ee9e4ef3857e1b3a3e32d5dd83772ff9d8d06959798c748e4d9d3f63b911451
+  filename: MANUAL DO SERVIDOR  ACÚMULO DE CARGOS EMPREGOS OU .docx
+  ext: .docx
+num_chunks: 9
+chunks_file: ../chunks/manual-do-servidor-acumulo-de-cargos-empregos-ou-0ee9e4ef.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:25+00:00'

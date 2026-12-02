@@ -1,0 +1,145 @@
+# ===================================
+# Docker Compose para Produção
+# Usa imagens pré-buildadas do Docker Hub
+# ===================================
+version: "3.8"
+
+services:
+  # ===================================
+  # MongoDB - Banco de Dados
+  # ===================================
+  mongodb:
+    image: mongo:7.0
+    container_name: iagent_uffs_mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGODB_PASSWORD:-admin123}
+      MONGO_INITDB_DATABASE: uffs_rag_db
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - iagent_uffs_network
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 40s
+
+  # ===================================
+  # Backend Flask - API + RAG
+  # Usa imagem do Docker Hub
+  # ===================================
+  backend:
+    image: ${DOCKER_USERNAME:-seudockerhub}/iagent-uffs-backend:${VERSION:-latest}
+    container_name: iagent_uffs_backend
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      # MongoDB
+      MONGODB_URI: mongodb://admin:${MONGODB_PASSWORD:-admin123}@mongodb:27017/uffs_rag_db?authSource=admin
+      MONGODB_HOST: mongodb
+      MONGODB_PORT: 27017
+      MONGODB_USER: admin
+      MONGODB_PASSWORD: ${MONGODB_PASSWORD:-admin123}
+      MONGODB_DB: uffs_rag_db
+
+      # Flask
+      FLASK_ENV: production
+      FLASK_DEBUG: 0
+      SECRET_KEY: ${SECRET_KEY}
+
+      # JWT
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY}
+      JWT_ACCESS_TOKEN_EXPIRES: 3600
+
+      # Gemini API
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
+
+      # CORS
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost,http://localhost:80}
+
+      # ChromaDB
+      CHROMA_DB_PATH: /app/data/chroma_db
+
+      # Logging
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+
+    volumes:
+      - chroma_data:/app/data/chroma_db
+      - chunks_data:/app/data/chunks
+      - chunks_anonymized:/app/data/chunks_anonymized
+      - backend_logs:/app/logs
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - iagent_uffs_network
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import requests; requests.get('http://localhost:5000/api/health', timeout=5)",
+        ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  # ===================================
+  # Frontend React + Nginx
+  # Usa imagem do Docker Hub
+  # ===================================
+  frontend:
+    image: ${DOCKER_USERNAME:-seudockerhub}/iagent-uffs-frontend:${VERSION:-latest}
+    container_name: iagent_uffs_frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "3000:80"
+    depends_on:
+      - backend
+    networks:
+      - iagent_uffs_network
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "wget",
+          "--no-verbose",
+          "--tries=1",
+          "--spider",
+          "http://localhost/",
+        ]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+# ===================================
+# Volumes Persistentes
+# ===================================
+volumes:
+  mongodb_data:
+    driver: local
+  chroma_data:
+    driver: local
+  chunks_data:
+    driver: local
+  chunks_anonymized:
+    driver: local
+  backend_logs:
+    driver: local
+
+# ===================================
+# Rede Interna
+# ===================================
+networks:
+  iagent_uffs_network:
+    driver: bridge

@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-estagio-probatorio-tae-para-in-c6080168
+source:
+  type: docx
+  size_bytes: 40648
+  source_path: Manual do Servidor/Manual do Servidor/Manual do Servidor  Estágio Probatório
+    TAE para in.docx
+  path: Manual do Servidor/Manual do Servidor/Manual do Servidor  Estágio Probatório
+    TAE para in.docx
+  sha256: c6080168364e0a463d6d0f86517c283ec2d33d6e3b26ca0c8113139cd86a2217
+  filename: Manual do Servidor  Estágio Probatório TAE para in.docx
+  ext: .docx
+num_chunks: 12
+chunks_file: ../chunks/manual-do-servidor-estagio-probatorio-tae-para-in-c6080168.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:31+00:00'

@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-certidao-negativa-de-encargos-91709ed8
+source:
+  type: docx
+  size_bytes: 38301
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CERTIDÃO
+    NEGATIVA DE ENCARGOS .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CERTIDÃO NEGATIVA
+    DE ENCARGOS .docx
+  sha256: 91709ed8cb359955acaad12c15b0c1d1fad725e133519de60369ab7f4227d266
+  filename: MANUAL DO SERVIDOR  CERTIDÃO NEGATIVA DE ENCARGOS .docx
+  ext: .docx
+num_chunks: 5
+chunks_file: ../chunks/manual-do-servidor-certidao-negativa-de-encargos-91709ed8.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

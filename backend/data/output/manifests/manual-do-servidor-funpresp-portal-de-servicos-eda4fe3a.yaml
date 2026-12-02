@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-funpresp-portal-de-servicos-eda4fe3a
+source:
+  type: docx
+  size_bytes: 37128
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  FUNPRESP  Portal
+    de Serviços  .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  FUNPRESP  Portal
+    de Serviços  .docx
+  sha256: eda4fe3a3372938f7b0343614e39c6b9550c8fe3d7782332682274a7187f7cf7
+  filename: MANUAL DO SERVIDOR  FUNPRESP  Portal de Serviços  .docx
+  ext: .docx
+num_chunks: 1
+chunks_file: ../chunks/manual-do-servidor-funpresp-portal-de-servicos-eda4fe3a.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:28+00:00'

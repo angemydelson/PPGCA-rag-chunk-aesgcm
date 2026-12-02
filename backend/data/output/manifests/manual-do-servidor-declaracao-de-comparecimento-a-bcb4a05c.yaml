@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-declaracao-de-comparecimento-a-bcb4a05c
+source:
+  type: docx
+  size_bytes: 38552
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  DECLARAÇÃO
+    DE COMPARECIMENTO A.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  DECLARAÇÃO DE COMPARECIMENTO
+    A.docx
+  sha256: bcb4a05cb7ba34a8f535dac616e00422054ce8be6f3830a95195ea4ab485e389
+  filename: MANUAL DO SERVIDOR  DECLARAÇÃO DE COMPARECIMENTO A.docx
+  ext: .docx
+num_chunks: 6
+chunks_file: ../chunks/manual-do-servidor-declaracao-de-comparecimento-a-bcb4a05c.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

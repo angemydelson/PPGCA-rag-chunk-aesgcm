@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-ajuda-de-custo-portal-de-serv-0f0222fc
+source:
+  type: docx
+  size_bytes: 39802
+  source_path: Manual do Servidor/Manual do Servidor/Manual do Servidor  Ajuda de
+    Custo  Portal de Serv.docx
+  path: Manual do Servidor/Manual do Servidor/Manual do Servidor  Ajuda de Custo  Portal
+    de Serv.docx
+  sha256: 0f0222fc271da2c3257334341f3a2e88f22cbd283dec64f1c9346f1cee83a587
+  filename: Manual do Servidor  Ajuda de Custo  Portal de Serv.docx
+  ext: .docx
+num_chunks: 10
+chunks_file: ../chunks/manual-do-servidor-ajuda-de-custo-portal-de-serv-0f0222fc.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:31+00:00'

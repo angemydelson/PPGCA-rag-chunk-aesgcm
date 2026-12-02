@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-designacao-para-funcao-gratific-8bf9fff6
+source:
+  type: docx
+  size_bytes: 38872
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  DESIGNAÇÃO PARA
+    FUNÇÃO GRATIFIC.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  DESIGNAÇÃO PARA FUNÇÃO
+    GRATIFIC.docx
+  sha256: 8bf9fff60f3137522a12a002c18426087c99fa17d59fa79e959a1ee9508765c7
+  filename: MANUAL DE CHEFIAS  DESIGNAÇÃO PARA FUNÇÃO GRATIFIC.docx
+  ext: .docx
+num_chunks: 7
+chunks_file: ../chunks/manual-de-chefias-designacao-para-funcao-gratific-8bf9fff6.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:22+00:00'

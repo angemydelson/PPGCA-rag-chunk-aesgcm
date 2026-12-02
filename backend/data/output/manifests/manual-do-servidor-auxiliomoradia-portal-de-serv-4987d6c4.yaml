@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-auxiliomoradia-portal-de-serv-4987d6c4
+source:
+  type: docx
+  size_bytes: 39147
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOMORADIA  Portal
+    de Serv.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOMORADIA  Portal
+    de Serv.docx
+  sha256: 4987d6c42343d0e87e8c3dcf9fac03db4d1b13a153af6b40393596a4e0530d31
+  filename: MANUAL DO SERVIDOR  AUXÍLIOMORADIA  Portal de Serv.docx
+  ext: .docx
+num_chunks: 8
+chunks_file: ../chunks/manual-do-servidor-auxiliomoradia-portal-de-serv-4987d6c4.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:26+00:00'

@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-quadro-de-horarios-de-trabalho-e2cd9aa0
+source:
+  type: docx
+  size_bytes: 37069
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  QUADRO DE HORÁRIOS
+    DE TRABALHO .docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  QUADRO DE HORÁRIOS DE
+    TRABALHO .docx
+  sha256: e2cd9aa034f07ae07bd8d75a8bfaf41f20aa0c2b9df6487911b767253a365658
+  filename: MANUAL DE CHEFIAS  QUADRO DE HORÁRIOS DE TRABALHO .docx
+  ext: .docx
+num_chunks: 1
+chunks_file: ../chunks/manual-de-chefias-quadro-de-horarios-de-trabalho-e2cd9aa0.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

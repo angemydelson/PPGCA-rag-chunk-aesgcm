@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-registro-eletronico-de-ponto-p-73857f0c
+source:
+  type: docx
+  size_bytes: 37490
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  REGISTRO ELETRÔNICO
+    DE PONTO  P.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  REGISTRO ELETRÔNICO DE
+    PONTO  P.docx
+  sha256: 73857f0c3fb4e1fe1208d3fda577aaa23a538aeedd5342c69faba6259576bd2f
+  filename: MANUAL DE CHEFIAS  REGISTRO ELETRÔNICO DE PONTO  P.docx
+  ext: .docx
+num_chunks: 3
+chunks_file: ../chunks/manual-de-chefias-registro-eletronico-de-ponto-p-73857f0c.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

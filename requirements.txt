@@ -1,0 +1,54 @@
+# Flask e extensões
+Flask==3.0.0
+flask-cors==4.0.0
+
+# Autenticação
+PyJWT==2.8.0
+werkzeug==3.0.1
+
+# MongoDB
+pymongo==4.6.1
+certifi==2023.11.17
+
+# Google Gemini
+google-generativeai==0.3.2
+
+# LangChain para embeddings e RAG
+langchain==0.3.0
+langchain-community==0.3.0
+langchain-core==0.3.0
+langchain-huggingface==0.1.0
+langchain-chroma==0.1.4
+
+# Embeddings
+sentence-transformers==3.0.1
+
+# ChromaDB para vector store
+chromadb==0.4.22
+
+# Processamento de dados
+pandas==2.1.4
+numpy==1.26.2
+
+# Leitura de arquivos
+jsonlines==4.0.0
+python-dotenv==1.0.0
+
+# Progress bars
+tqdm==4.66.1
+
+# Utilities
+python-dateutil==2.8.2
+
+# Leitura e chunking de documentos
+pypdf>=4.2.0
+docx2txt>=0.8.0
+python-pptx>=1.0.2
+tiktoken>=0.7.0
+blingfire==0.1.8
+charset-normalizer>=3.3.2
+python-slugify>=8.0.4
+PyYAML>=6.0.2
+
+# Servidor WSGI para produção
+gunicorn==21.2.0

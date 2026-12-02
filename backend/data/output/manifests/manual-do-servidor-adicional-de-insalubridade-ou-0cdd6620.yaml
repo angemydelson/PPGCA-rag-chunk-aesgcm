@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-adicional-de-insalubridade-ou-0cdd6620
+source:
+  type: docx
+  size_bytes: 40719
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ADICIONAL
+    DE INSALUBRIDADE OU .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ADICIONAL DE INSALUBRIDADE
+    OU .docx
+  sha256: 0cdd6620990ea5dab4ad16329a1aa7fcedce4415e3635bfdddb305aba2fa3752
+  filename: MANUAL DO SERVIDOR  ADICIONAL DE INSALUBRIDADE OU .docx
+  ext: .docx
+num_chunks: 18
+chunks_file: ../chunks/manual-do-servidor-adicional-de-insalubridade-ou-0cdd6620.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:25+00:00'

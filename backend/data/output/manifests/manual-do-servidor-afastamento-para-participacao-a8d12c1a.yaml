@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-afastamento-para-participacao-a8d12c1a
+source:
+  type: docx
+  size_bytes: 37824
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO
+    PARA PARTICIPAÇÃO .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO PARA
+    PARTICIPAÇÃO .docx
+  sha256: a8d12c1a28e27f038fe7a35f8a924ddc91bff291e01b6e382d4862f77cf50114
+  filename: MANUAL DO SERVIDOR  AFASTAMENTO PARA PARTICIPAÇÃO .docx
+  ext: .docx
+num_chunks: 3
+chunks_file: ../chunks/manual-do-servidor-afastamento-para-participacao-a8d12c1a.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:25+00:00'

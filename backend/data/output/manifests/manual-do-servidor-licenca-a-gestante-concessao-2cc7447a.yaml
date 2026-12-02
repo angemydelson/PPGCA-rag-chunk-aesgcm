@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-licenca-a-gestante-concessao-2cc7447a
+source:
+  type: docx
+  size_bytes: 39213
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA À
+    GESTANTE  CONCESSÃO .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA À GESTANTE  CONCESSÃO
+    .docx
+  sha256: 2cc7447a3406be4f6a6b0fa1866414b2c1338758074926594067107ce44d0068
+  filename: MANUAL DO SERVIDOR  LICENÇA À GESTANTE  CONCESSÃO .docx
+  ext: .docx
+num_chunks: 8
+chunks_file: ../chunks/manual-do-servidor-licenca-a-gestante-concessao-2cc7447a.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:29+00:00'

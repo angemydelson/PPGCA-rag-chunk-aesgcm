@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-retribuicao-por-titulacao-por-9f32a915
+source:
+  type: docx
+  size_bytes: 39806
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  RETRIBUIÇÃO
+    POR TITULAÇÃO  Por.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  RETRIBUIÇÃO POR
+    TITULAÇÃO  Por.docx
+  sha256: 9f32a9154ec66ee09ea608d3b34efbd9822674ef5f0a9593ceecf5afd3a2a7be
+  filename: MANUAL DO SERVIDOR  RETRIBUIÇÃO POR TITULAÇÃO  Por.docx
+  ext: .docx
+num_chunks: 10
+chunks_file: ../chunks/manual-do-servidor-retribuicao-por-titulacao-por-9f32a915.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:31+00:00'

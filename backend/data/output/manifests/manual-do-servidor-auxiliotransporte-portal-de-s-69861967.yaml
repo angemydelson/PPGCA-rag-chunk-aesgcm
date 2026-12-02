@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-auxiliotransporte-portal-de-s-69861967
+source:
+  type: docx
+  size_bytes: 42133
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOTRANSPORTE  Portal
+    de S.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOTRANSPORTE  Portal
+    de S.docx
+  sha256: 69861967b08bbe88b4434324f0fbdda401408b254eeb730d9217cc5e2a612649
+  filename: MANUAL DO SERVIDOR  AUXÍLIOTRANSPORTE  Portal de S.docx
+  ext: .docx
+num_chunks: 22
+chunks_file: ../chunks/manual-do-servidor-auxiliotransporte-portal-de-s-69861967.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:26+00:00'

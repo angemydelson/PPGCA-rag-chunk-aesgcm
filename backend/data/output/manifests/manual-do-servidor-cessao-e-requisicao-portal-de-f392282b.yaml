@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-cessao-e-requisicao-portal-de-f392282b
+source:
+  type: docx
+  size_bytes: 39843
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CESSÃO E
+    REQUISIÇÃO  Portal de.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CESSÃO E REQUISIÇÃO  Portal
+    de.docx
+  sha256: f392282b9d3b1a21f18ce9dd844366afe30e31bd55d6039d9a2258e15912c9e9
+  filename: MANUAL DO SERVIDOR  CESSÃO E REQUISIÇÃO  Portal de.docx
+  ext: .docx
+num_chunks: 12
+chunks_file: ../chunks/manual-do-servidor-cessao-e-requisicao-portal-de-f392282b.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

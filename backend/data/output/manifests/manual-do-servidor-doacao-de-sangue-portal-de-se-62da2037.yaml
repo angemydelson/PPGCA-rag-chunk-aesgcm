@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-doacao-de-sangue-portal-de-se-62da2037
+source:
+  type: docx
+  size_bytes: 37813
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  DOAÇÃO DE
+    SANGUE  Portal de Se.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  DOAÇÃO DE SANGUE  Portal
+    de Se.docx
+  sha256: 62da2037bab4351038882e88ca8566cb929eb890f20bb306abaf0b22a03ba64a
+  filename: MANUAL DO SERVIDOR  DOAÇÃO DE SANGUE  Portal de Se.docx
+  ext: .docx
+num_chunks: 3
+chunks_file: ../chunks/manual-do-servidor-doacao-de-sangue-portal-de-se-62da2037.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

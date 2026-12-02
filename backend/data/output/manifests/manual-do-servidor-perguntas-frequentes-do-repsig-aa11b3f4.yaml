@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-perguntas-frequentes-do-repsig-aa11b3f4
+source:
+  type: docx
+  size_bytes: 43458
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PERGUNTAS
+    FREQUENTES DO REPSIG.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PERGUNTAS FREQUENTES
+    DO REPSIG.docx
+  sha256: aa11b3f49888b77e32d2d674020b06428b8ff949b8cd6fb1c7718fe93ba66003
+  filename: MANUAL DO SERVIDOR  PERGUNTAS FREQUENTES DO REPSIG.docx
+  ext: .docx
+num_chunks: 24
+chunks_file: ../chunks/manual-do-servidor-perguntas-frequentes-do-repsig-aa11b3f4.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:30+00:00'

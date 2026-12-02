@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-afastamento-para-exercicio-de-e5ecf443
+source:
+  type: docx
+  size_bytes: 38200
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO
+    PARA EXERCÍCIO DE .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO PARA
+    EXERCÍCIO DE .docx
+  sha256: e5ecf443ffe3c95a95e9d0a21580115b53bb912cd95daba1d416789b13b80eff
+  filename: MANUAL DO SERVIDOR  AFASTAMENTO PARA EXERCÍCIO DE .docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-do-servidor-afastamento-para-exercicio-de-e5ecf443.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:25+00:00'

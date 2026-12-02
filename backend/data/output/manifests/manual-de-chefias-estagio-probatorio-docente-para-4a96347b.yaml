@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-estagio-probatorio-docente-para-4a96347b
+source:
+  type: docx
+  size_bytes: 40916
+  source_path: Manual da Chefia/Manual da Chefia/Manual de Chefias  Estágio Probatório
+    Docente para.docx
+  path: Manual da Chefia/Manual da Chefia/Manual de Chefias  Estágio Probatório Docente
+    para.docx
+  sha256: 4a96347bdfe286c317e27d8ab127236bf28b4f814f899c28d8a25c5aaf6897c1
+  filename: Manual de Chefias  Estágio Probatório Docente para.docx
+  ext: .docx
+num_chunks: 14
+chunks_file: ../chunks/manual-de-chefias-estagio-probatorio-docente-para-4a96347b.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

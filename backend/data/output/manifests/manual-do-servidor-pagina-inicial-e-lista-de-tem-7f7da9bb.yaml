@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-pagina-inicial-e-lista-de-tem-7f7da9bb
+source:
+  type: docx
+  size_bytes: 39511
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR PÁGINA INICIAL
+    E LISTA DE TEM.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR PÁGINA INICIAL E
+    LISTA DE TEM.docx
+  sha256: 7f7da9bbe5f9be3e7a7413cd2c7c9dd67173d4b7b14d9fa01e447ede406853d2
+  filename: MANUAL DO SERVIDOR PÁGINA INICIAL E LISTA DE TEM.docx
+  ext: .docx
+num_chunks: 7
+chunks_file: ../chunks/manual-do-servidor-pagina-inicial-e-lista-de-tem-7f7da9bb.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:31+00:00'

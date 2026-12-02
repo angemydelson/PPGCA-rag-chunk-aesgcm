@@ -1,0 +1,373 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Design tokens — light / dark
+  Verde institucional UFFS: #00693E (Manual de Identidade Visual)
+  Marca (fundos/botões) permanece fixa; tipografia e superfícies adaptam.
+*/
+:root {
+  /* Marca fixa */
+  --uffs-green: #00693e;
+  --uffs-green-light: #008552;
+  --uffs-green-dark: #004d2e;
+  --brand-sidebar: #004d2e;
+  --brand-ink: #0f172a;
+
+  /* Superfícies */
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-muted: #eef2f0;
+  --border: #c9d5ce;
+  --border-strong: #8fa399;
+
+  /* Tipografia — alto contraste */
+  --text-primary: #0f172a;
+  --text-secondary: #1a3d2e;
+  --text-muted: #3d5248;
+  --text-caption: #5a6f64;
+
+  --page-bg: #f3f6f4;
+  --page-glow-a: rgba(0, 105, 62, 0.08);
+  --page-glow-b: rgba(15, 23, 42, 0.03);
+
+  font-family: "Fira Sans", "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+  color: var(--text-primary);
+  background-color: var(--page-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark {
+  --uffs-green: #3dd68c;
+  --uffs-green-light: #6ee7a8;
+  --uffs-green-dark: #22c55e;
+  --brand-sidebar: #003825;
+  --brand-ink: #0f172a;
+
+  --surface: #152033;
+  --surface-raised: #1c2b44;
+  --surface-muted: #1e2d45;
+  --border: #3d4f66;
+  --border-strong: #64748b;
+
+  --text-primary: #f8fafc;
+  --text-secondary: #e8eef5;
+  --text-muted: #c8d4e0;
+  --text-caption: #a8b8c8;
+
+  --page-bg: #0b1220;
+  --page-glow-a: rgba(61, 214, 140, 0.07);
+  --page-glow-b: rgba(0, 0, 0, 0.35);
+
+  color-scheme: dark;
+  color: var(--text-primary);
+  background-color: var(--page-bg);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background:
+    radial-gradient(ellipse at top right, var(--page-glow-a), transparent 45%),
+    radial-gradient(ellipse at bottom left, var(--page-glow-b), transparent 40%),
+    var(--page-bg);
+  transition: background-color 0.2s ease, color 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-muted);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--uffs-green);
+}
+
+@keyframes typing {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(-10px);
+  }
+}
+
+.typing-indicator span {
+  animation: typing 1.4s infinite;
+  display: inline-block;
+}
+
+.typing-indicator span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-indicator span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.markdown-content {
+  font-size: 0.9375rem;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 640px) {
+  .markdown-content {
+    font-size: 1rem;
+  }
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.markdown-content p {
+  margin-bottom: 1em;
+  color: var(--text-secondary);
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  margin-left: 1.5em;
+  margin-bottom: 1em;
+}
+
+.markdown-content code {
+  background-color: var(--surface-muted);
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+.markdown-content pre {
+  background-color: var(--surface-muted);
+  padding: 1em;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin-bottom: 1em;
+  border: 1px solid var(--border);
+}
+
+.markdown-content pre code {
+  background-color: transparent;
+  padding: 0;
+}
+
+@layer components {
+  .page-shell {
+    @apply p-4 sm:p-6 lg:p-8 mx-auto w-full;
+  }
+
+  .page-title {
+    @apply font-display text-2xl sm:text-3xl font-bold tracking-tight;
+    color: var(--text-primary);
+  }
+
+  .page-subtitle {
+    @apply text-sm sm:text-base leading-relaxed;
+    color: var(--text-secondary);
+  }
+
+  .section-title {
+    @apply font-display text-lg font-semibold;
+    color: var(--text-primary);
+  }
+
+  .metric-value {
+    @apply text-2xl sm:text-3xl font-extrabold tabular-nums tracking-tight;
+    color: var(--text-primary);
+  }
+
+  .metric-label {
+    @apply text-sm font-semibold;
+    color: var(--text-secondary);
+  }
+
+  .metric-hint {
+    @apply text-xs font-medium;
+    color: var(--text-muted);
+  }
+
+  .form-label {
+    @apply block text-sm font-semibold mb-2;
+    color: var(--text-primary);
+  }
+
+  .table-head {
+    @apply text-xs font-bold uppercase tracking-wider;
+    color: var(--text-secondary);
+  }
+
+  .card-surface {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  }
+
+  .dark .card-surface {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  }
+
+  .auth-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  }
+
+  .input-field {
+    @apply rounded-lg focus:outline-none;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    color: var(--text-primary);
+  }
+
+  .input-field::placeholder {
+    color: var(--text-caption);
+  }
+
+  .input-field:focus {
+    border-color: var(--uffs-green);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--uffs-green) 35%, transparent);
+  }
+
+  .text-hint {
+    @apply text-sm;
+    color: var(--text-muted);
+  }
+
+  .text-meta {
+    @apply text-xs;
+    color: var(--text-muted);
+  }
+
+  .surface-main {
+    background: var(--page-bg);
+    transition: background-color 0.2s ease;
+  }
+
+  .surface-panel {
+    background: var(--surface);
+    border-color: var(--border);
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg font-semibold text-white transition-colors disabled:opacity-50 touch-manipulation;
+    background: #00693e;
+  }
+
+  .btn-primary:hover {
+    background: #008552;
+  }
+
+  .dark .btn-primary {
+    background: #00693e;
+    color: #fff;
+  }
+
+  .dark .btn-primary:hover {
+    background: #008552;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg font-semibold transition-colors disabled:opacity-50 touch-manipulation;
+    background: var(--surface-muted);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--border-strong);
+  }
+
+  .btn-navy {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg font-semibold text-white transition-colors disabled:opacity-50 touch-manipulation;
+    background: var(--brand-ink);
+  }
+
+  .btn-navy:hover {
+    background: #1e293b;
+  }
+
+  .chip {
+    @apply inline-flex items-center px-2 py-0.5 rounded-md text-xs font-semibold uppercase tracking-wide;
+    background: var(--surface-muted);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+
+  .alert-warning {
+    @apply flex items-start gap-3 p-4 rounded-xl;
+    background: #fffbeb;
+    border: 1px solid #d97706;
+    color: #78350f;
+  }
+
+  .dark .alert-warning {
+    background: rgba(217, 119, 6, 0.15);
+    border-color: #f59e0b;
+    color: #fde68a;
+  }
+
+  .brand-sidebar {
+    background: var(--brand-sidebar);
+    color: #ffffff;
+  }
+
+  /* Compat: text-uffs-navy usado como tipografia → adapta no dark */
+  .text-heading {
+    color: var(--text-primary);
+  }
+}
+
+/*
+  Quando text-uffs-navy / text-uffs-slate forem usados como TEXTO
+  (não como fundo), o dark mode precisa clarear. Fundos usam
+  brand-sidebar / btn-* com hex fixo.
+*/
+.dark .text-uffs-navy {
+  color: var(--text-primary);
+}

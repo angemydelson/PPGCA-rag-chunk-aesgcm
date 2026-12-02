@@ -1,0 +1,81 @@
+# Ambiente Virtual Python
+.venv/
+venv/
+ENV/
+env/
+
+# Arquivos antigos (não versionar)
+_archive/
+
+# Logs
+logs/
+*.log
+backend.log
+frontend.log
+
+# PIDs
+.backend.pid
+.frontend.pid
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Node
+node_modules/
+frontend/dist/
+frontend/build/
+
+# Variáveis de ambiente
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# # Dados (NÃO versionar)
+# backend/data/chroma_db/
+# backend/data/chunks_anonymized/
+# *.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Gerados / dependencias
+__pycache__/
+*.pyc
+node_modules/
+venv/
+.venv/
+
+# Segredos (nunca versionar)
+.env
+.env.*
+
+# Artefatos LaTeX
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz

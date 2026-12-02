@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-registro-eletronico-de-ponto-r-4a12d2cb
+source:
+  type: docx
+  size_bytes: 37493
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REGISTRO
+    ELETRÔNICO DE PONTO R.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REGISTRO ELETRÔNICO
+    DE PONTO R.docx
+  sha256: 4a12d2cbcef4d1a3bf83dfe80015a2f379d41d985c64c34e2f498bd803765660
+  filename: MANUAL DO SERVIDOR  REGISTRO ELETRÔNICO DE PONTO R.docx
+  ext: .docx
+num_chunks: 3
+chunks_file: ../chunks/manual-do-servidor-registro-eletronico-de-ponto-r-4a12d2cb.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:31+00:00'

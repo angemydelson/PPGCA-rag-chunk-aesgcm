@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-licenca-por-motivo-de-afastame-44885ce5
+source:
+  type: docx
+  size_bytes: 39385
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR
+    MOTIVO DE AFASTAME.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR MOTIVO
+    DE AFASTAME.docx
+  sha256: 44885ce510d9f1e61b4a9ab0d508654c64688eba05810a356d4bf05025fa3268
+  filename: MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE AFASTAME.docx
+  ext: .docx
+num_chunks: 10
+chunks_file: ../chunks/manual-do-servidor-licenca-por-motivo-de-afastame-44885ce5.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:29+00:00'

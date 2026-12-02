@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-avaliacao-de-desempenho-docent-589c9423
+source:
+  type: docx
+  size_bytes: 39863
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AVALIAÇÃO
+    DE DESEMPENHO DOCENT.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AVALIAÇÃO DE DESEMPENHO
+    DOCENT.docx
+  sha256: 589c9423d5dabbdb1ab3c352de986f896c06fa4d8db40ca7388f5c56e3dfddc1
+  filename: MANUAL DO SERVIDOR  AVALIAÇÃO DE DESEMPENHO DOCENT.docx
+  ext: .docx
+num_chunks: 13
+chunks_file: ../chunks/manual-do-servidor-avaliacao-de-desempenho-docent-589c9423.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:26+00:00'

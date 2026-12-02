@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-certidao-por-tempo-de-contribu-1f6e9478
+source:
+  type: docx
+  size_bytes: 38233
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CERTIDÃO
+    POR TEMPO DE CONTRIBU.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CERTIDÃO POR TEMPO
+    DE CONTRIBU.docx
+  sha256: 1f6e9478a0a2873e00b8b6361fc40cb3898530cde5e9efefd02654be3430bcaa
+  filename: MANUAL DO SERVIDOR  CERTIDÃO POR TEMPO DE CONTRIBU.docx
+  ext: .docx
+num_chunks: 5
+chunks_file: ../chunks/manual-do-servidor-certidao-por-tempo-de-contribu-1f6e9478.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

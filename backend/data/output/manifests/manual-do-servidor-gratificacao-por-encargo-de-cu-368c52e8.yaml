@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-gratificacao-por-encargo-de-cu-368c52e8
+source:
+  type: docx
+  size_bytes: 42195
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  GRATIFICAÇÃO
+    POR ENCARGO DE CU.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  GRATIFICAÇÃO POR
+    ENCARGO DE CU.docx
+  sha256: 368c52e8fb2b57c03fc8934ddc39e985ece1a3a8c79a0517037976361450aacf
+  filename: MANUAL DO SERVIDOR  GRATIFICAÇÃO POR ENCARGO DE CU.docx
+  ext: .docx
+num_chunks: 22
+chunks_file: ../chunks/manual-do-servidor-gratificacao-por-encargo-de-cu-368c52e8.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:28+00:00'

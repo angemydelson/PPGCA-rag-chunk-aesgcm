@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-prorrogacao-da-licenca-aoa-ado-237ecf23
+source:
+  type: docx
+  size_bytes: 38103
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PRORROGAÇÃO
+    DA LICENÇA AOÀ ADO.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PRORROGAÇÃO DA LICENÇA
+    AOÀ ADO.docx
+  sha256: 237ecf231b766f72385c672cebd1b98ec38eb1deedf8702f773c37c3350e65bb
+  filename: MANUAL DO SERVIDOR  PRORROGAÇÃO DA LICENÇA AOÀ ADO.docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-do-servidor-prorrogacao-da-licenca-aoa-ado-237ecf23.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:30+00:00'

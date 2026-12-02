@@ -1,0 +1,17 @@
+doc_id: manual-do-servidor-incentivo-a-qualificacao-port-84e40be2
+source:
+  type: docx
+  size_bytes: 39825
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  INCENTIVO
+    À QUALIFICAÇÃO  Port.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  INCENTIVO À QUALIFICAÇÃO  Port.docx
+  sha256: 84e40be22b372d19a4258d617294bd519876d3b0b6b6e9af83787763b739afeb
+  filename: MANUAL DO SERVIDOR  INCENTIVO À QUALIFICAÇÃO  Port.docx
+  ext: .docx
+num_chunks: 12
+chunks_file: ../chunks/manual-do-servidor-incentivo-a-qualificacao-port-84e40be2.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:28+00:00'

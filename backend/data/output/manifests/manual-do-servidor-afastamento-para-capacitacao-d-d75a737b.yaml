@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-afastamento-para-capacitacao-d-d75a737b
+source:
+  type: docx
+  size_bytes: 43394
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO
+    PARA CAPACITAÇÃO D.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO PARA
+    CAPACITAÇÃO D.docx
+  sha256: d75a737b7f75c0a6ff41b14469bb13d63c120c1da959f4398e8756de3fb327ce
+  filename: MANUAL DO SERVIDOR  AFASTAMENTO PARA CAPACITAÇÃO D.docx
+  ext: .docx
+num_chunks: 32
+chunks_file: ../chunks/manual-do-servidor-afastamento-para-capacitacao-d-d75a737b.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:25+00:00'

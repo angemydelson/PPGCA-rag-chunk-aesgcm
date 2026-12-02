@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-auxilio-preescola-indireto-po-900c567c
+source:
+  type: docx
+  size_bytes: 38594
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIO PRÉESCOLA
+    INDIRETO  Po.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIO PRÉESCOLA
+    INDIRETO  Po.docx
+  sha256: 900c567c29cab277adb6ef4dc9239d187ea81a574fc744916bda3c27f859ee04
+  filename: MANUAL DO SERVIDOR  AUXÍLIO PRÉESCOLA INDIRETO  Po.docx
+  ext: .docx
+num_chunks: 5
+chunks_file: ../chunks/manual-do-servidor-auxilio-preescola-indireto-po-900c567c.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:26+00:00'

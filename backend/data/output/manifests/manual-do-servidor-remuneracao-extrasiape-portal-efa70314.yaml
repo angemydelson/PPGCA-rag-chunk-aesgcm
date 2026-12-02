@@ -1,0 +1,17 @@
+doc_id: manual-do-servidor-remuneracao-extrasiape-portal-efa70314
+source:
+  type: docx
+  size_bytes: 39801
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REMUNERAÇÃO
+    EXTRASIAPE  Portal.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REMUNERAÇÃO EXTRASIAPE  Portal.docx
+  sha256: efa70314553ee1435b67cb64667c6f20ca512417872a220e867546fd34f935ec
+  filename: MANUAL DO SERVIDOR  REMUNERAÇÃO EXTRASIAPE  Portal.docx
+  ext: .docx
+num_chunks: 10
+chunks_file: ../chunks/manual-do-servidor-remuneracao-extrasiape-portal-efa70314.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:31+00:00'

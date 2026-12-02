@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-avaliacao-de-desempenho-dos-se-19e40096
+source:
+  type: docx
+  size_bytes: 40321
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AVALIAÇÃO
+    DE DESEMPENHO DOS SE.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AVALIAÇÃO DE DESEMPENHO
+    DOS SE.docx
+  sha256: 19e40096d4dd5db9ea19bae1202a416f64fb91a7e3dec38a6ea637e6698a8bcf
+  filename: MANUAL DO SERVIDOR  AVALIAÇÃO DE DESEMPENHO DOS SE.docx
+  ext: .docx
+num_chunks: 14
+chunks_file: ../chunks/manual-do-servidor-avaliacao-de-desempenho-dos-se-19e40096.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:26+00:00'

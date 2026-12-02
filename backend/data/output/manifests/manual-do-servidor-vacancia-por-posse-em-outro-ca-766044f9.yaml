@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-vacancia-por-posse-em-outro-ca-766044f9
+source:
+  type: docx
+  size_bytes: 38323
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  VACÂNCIA
+    POR POSSE EM OUTRO CA.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  VACÂNCIA POR POSSE
+    EM OUTRO CA.docx
+  sha256: 766044f90e01bc3240493706d2f11275db4e9acf8888611bf16b7ec7864baac5
+  filename: MANUAL DO SERVIDOR  VACÂNCIA POR POSSE EM OUTRO CA.docx
+  ext: .docx
+num_chunks: 5
+chunks_file: ../chunks/manual-do-servidor-vacancia-por-posse-em-outro-ca-766044f9.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:31+00:00'

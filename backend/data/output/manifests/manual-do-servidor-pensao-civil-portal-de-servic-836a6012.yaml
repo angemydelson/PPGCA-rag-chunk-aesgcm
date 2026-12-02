@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-pensao-civil-portal-de-servic-836a6012
+source:
+  type: docx
+  size_bytes: 39905
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PENSÃO CIVIL  Portal
+    de Serviç.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PENSÃO CIVIL  Portal
+    de Serviç.docx
+  sha256: 836a60129a9bbd869419d7b19433e219713eabc291c171e3e8b0e9ef01c106c6
+  filename: MANUAL DO SERVIDOR  PENSÃO CIVIL  Portal de Serviç.docx
+  ext: .docx
+num_chunks: 15
+chunks_file: ../chunks/manual-do-servidor-pensao-civil-portal-de-servic-836a6012.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:29+00:00'

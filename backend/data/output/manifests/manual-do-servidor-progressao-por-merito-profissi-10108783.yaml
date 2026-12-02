@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-progressao-por-merito-profissi-10108783
+source:
+  type: docx
+  size_bytes: 38043
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PROGRESSÃO
+    POR MÉRITO PROFISSI.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PROGRESSÃO POR MÉRITO
+    PROFISSI.docx
+  sha256: 101087835f0cd01cbd1d5dcf548113cae79d57b12d969e2aee52e2d4628a6aea
+  filename: MANUAL DO SERVIDOR  PROGRESSÃO POR MÉRITO PROFISSI.docx
+  ext: .docx
+num_chunks: 3
+chunks_file: ../chunks/manual-do-servidor-progressao-por-merito-profissi-10108783.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:30+00:00'

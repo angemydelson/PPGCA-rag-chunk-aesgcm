@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-avaliacao-de-desempenho-docente-1-a6aa2215
+source:
+  type: docx
+  size_bytes: 38757
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  AVALIAÇÃO DE DESEMPENHO
+    DOCENTE_1.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  AVALIAÇÃO DE DESEMPENHO
+    DOCENTE_1.docx
+  sha256: a6aa22154662bdef88b330c277c95919d7bac1c7811a7bbff8fb5963e78ff948
+  filename: MANUAL DE CHEFIAS  AVALIAÇÃO DE DESEMPENHO DOCENTE_1.docx
+  ext: .docx
+num_chunks: 9
+chunks_file: ../chunks/manual-de-chefias-avaliacao-de-desempenho-docente-1-a6aa2215.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:22+00:00'

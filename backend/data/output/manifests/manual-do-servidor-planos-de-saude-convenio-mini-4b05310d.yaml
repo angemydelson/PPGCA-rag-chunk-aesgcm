@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-planos-de-saude-convenio-mini-4b05310d
+source:
+  type: docx
+  size_bytes: 40189
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLANOS DE
+    SAÚDE  CONVÊNIO MINI.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLANOS DE SAÚDE  CONVÊNIO
+    MINI.docx
+  sha256: 4b05310d333c190f25914994730d2f7bb9df65dd18811e307a2ad4541bfbea1b
+  filename: MANUAL DO SERVIDOR  PLANOS DE SAÚDE  CONVÊNIO MINI.docx
+  ext: .docx
+num_chunks: 12
+chunks_file: ../chunks/manual-do-servidor-planos-de-saude-convenio-mini-4b05310d.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:30+00:00'

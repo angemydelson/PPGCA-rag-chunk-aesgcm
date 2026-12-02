@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-adicional-de-insalubridade-ou-p-1633665e
+source:
+  type: docx
+  size_bytes: 40686
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ADICIONAL DE INSALUBRIDADE
+    OU P.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ADICIONAL DE INSALUBRIDADE
+    OU P.docx
+  sha256: 1633665e8d6e34d47e9087ee219b04c5325ebbed023ea775cc125d89cb0e3d8d
+  filename: MANUAL DE CHEFIAS  ADICIONAL DE INSALUBRIDADE OU P.docx
+  ext: .docx
+num_chunks: 18
+chunks_file: ../chunks/manual-de-chefias-adicional-de-insalubridade-ou-p-1633665e.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:22+00:00'

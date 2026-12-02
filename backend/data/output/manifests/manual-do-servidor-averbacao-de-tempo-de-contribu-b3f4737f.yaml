@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-averbacao-de-tempo-de-contribu-b3f4737f
+source:
+  type: docx
+  size_bytes: 40598
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AVERBAÇÃO
+    DE TEMPO DE CONTRIBU.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AVERBAÇÃO DE TEMPO
+    DE CONTRIBU.docx
+  sha256: b3f4737f003fe3a75e81c86e926f698f29a4b768772e3590641b0c47a41897ad
+  filename: MANUAL DO SERVIDOR  AVERBAÇÃO DE TEMPO DE CONTRIBU.docx
+  ext: .docx
+num_chunks: 18
+chunks_file: ../chunks/manual-do-servidor-averbacao-de-tempo-de-contribu-b3f4737f.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

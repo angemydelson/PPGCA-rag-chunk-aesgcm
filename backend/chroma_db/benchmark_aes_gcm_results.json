@@ -1,0 +1,77 @@
+{
+  "chunks_dir": "data\\chunks_anonymized",
+  "microbenchmark": {
+    "n": 200,
+    "text_len": 800,
+    "encrypt_mean_s": 3.374999505467713e-06,
+    "encrypt_std_s": 2.053035287090794e-06,
+    "encrypt_mean_ms": 0.003374999505467713,
+    "decrypt_mean_s": 2.351001021452248e-06,
+    "decrypt_std_s": 8.415673691309585e-07,
+    "decrypt_mean_ms": 0.002351001021452248,
+    "ciphertext_b64_len": 1104
+  },
+  "baseline": {
+    "label": "baseline",
+    "encrypt_at_rest": false,
+    "ingest_wall_s": 7.528776400024071,
+    "ingest_stats": {
+      "total_chunks": 200,
+      "total_documents": 200,
+      "successfully_processed": 200,
+      "failed_count": 0,
+      "processing_time_seconds": 7.528443,
+      "embed_time_seconds": 6.8356,
+      "encrypt_time_seconds": 0.0,
+      "store_time_seconds": 0.6753,
+      "encrypt_at_rest": false,
+      "embeddings_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "vector_store_path": "C:\\Users\\Softex\\Documents\\Angemydelson-PPGCA\\Materias\\Criptografia\\Tema do Artigo\\IAgent_bot_IA-main\\IAgent_bot_IA-main\\backend\\chroma_db\\_bench_aes\\baseline",
+      "collection_name": "bench_baseline",
+      "processed_at": "2026-11-27T17:56:30.652249"
+    },
+    "query": "regulamento procedimento documentos institucionais",
+    "k": 5,
+    "runs": 5,
+    "hits_last": 5,
+    "search_mean_s": 0.0241375399986282,
+    "search_std_s": 0.011001843042736782,
+    "decrypt_mean_s": 1.6200030222535135e-05,
+    "decrypt_std_s": 3.7662956859882e-06,
+    "search_plus_decrypt_mean_s": 0.024153740028850734
+  },
+  "aesgcm": {
+    "label": "aesgcm",
+    "encrypt_at_rest": true,
+    "ingest_wall_s": 9.063367399969138,
+    "ingest_stats": {
+      "total_chunks": 200,
+      "total_documents": 200,
+      "successfully_processed": 200,
+      "failed_count": 0,
+      "processing_time_seconds": 9.064929,
+      "embed_time_seconds": 7.8745,
+      "encrypt_time_seconds": 0.0038,
+      "store_time_seconds": 1.1702,
+      "encrypt_at_rest": true,
+      "embeddings_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "vector_store_path": "C:\\Users\\Softex\\Documents\\Angemydelson-PPGCA\\Materias\\Criptografia\\Tema do Artigo\\IAgent_bot_IA-main\\IAgent_bot_IA-main\\backend\\chroma_db\\_bench_aes\\aesgcm",
+      "collection_name": "bench_aesgcm",
+      "processed_at": "2026-11-27T17:56:40.897682"
+    },
+    "query": "regulamento procedimento documentos institucionais",
+    "k": 5,
+    "runs": 5,
+    "hits_last": 5,
+    "search_mean_s": 0.023444280005060138,
+    "search_std_s": 0.017058214033800343,
+    "decrypt_mean_s": 0.00017131997738033532,
+    "decrypt_std_s": 2.0844338929441976e-05,
+    "search_plus_decrypt_mean_s": 0.023615599982440474
+  },
+  "comparison": {
+    "ingest_delta_pct": 20.38,
+    "search_plus_decrypt_delta_pct": -2.23,
+    "encrypt_time_s_from_stats": 0.0038
+  }
+}

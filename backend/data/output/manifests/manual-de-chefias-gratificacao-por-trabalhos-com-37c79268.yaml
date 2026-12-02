@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-gratificacao-por-trabalhos-com-37c79268
+source:
+  type: docx
+  size_bytes: 39979
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  GRATIFICAÇÃO POR
+    TRABALHOS COM .docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  GRATIFICAÇÃO POR TRABALHOS
+    COM .docx
+  sha256: 37c79268bec69558012ce3c509196df7d94bf3b5f69ee513593d20564e92585b
+  filename: MANUAL DE CHEFIAS  GRATIFICAÇÃO POR TRABALHOS COM .docx
+  ext: .docx
+num_chunks: 13
+chunks_file: ../chunks/manual-de-chefias-gratificacao-por-trabalhos-com-37c79268.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-progressao-e-promocao-na-carre-03c698ba
+source:
+  type: docx
+  size_bytes: 38015
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PROGRESSÃO
+    E PROMOÇÃO NA CARRE.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PROGRESSÃO E PROMOÇÃO
+    NA CARRE.docx
+  sha256: 03c698bad87c2ef3f18311dd7f63de8c89eb6628730a660f1ade66908ca057e3
+  filename: MANUAL DO SERVIDOR  PROGRESSÃO E PROMOÇÃO NA CARRE.docx
+  ext: .docx
+num_chunks: 3
+chunks_file: ../chunks/manual-do-servidor-progressao-e-promocao-na-carre-03c698ba.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:30+00:00'

@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-dependente-para-fins-de-abatim-80af1be1
+source:
+  type: docx
+  size_bytes: 38362
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  DEPENDENTE
+    PARA FINS DE ABATIM.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  DEPENDENTE PARA
+    FINS DE ABATIM.docx
+  sha256: 80af1be1e47b4be62ceb3522c8bd94035778b33bdbb44e829908a68813766a19
+  filename: MANUAL DO SERVIDOR  DEPENDENTE PARA FINS DE ABATIM.docx
+  ext: .docx
+num_chunks: 6
+chunks_file: ../chunks/manual-do-servidor-dependente-para-fins-de-abatim-80af1be1.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

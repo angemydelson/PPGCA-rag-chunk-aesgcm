@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-licenca-por-motivo-de-falecime-e98510c5
+source:
+  type: docx
+  size_bytes: 37880
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR
+    MOTIVO DE FALECIME.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR MOTIVO
+    DE FALECIME.docx
+  sha256: e98510c5f1c320f7aca7ba0da3f17bb06cab5e7dbe4304f379641b63df521205
+  filename: MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE FALECIME.docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-do-servidor-licenca-por-motivo-de-falecime-e98510c5.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:29+00:00'

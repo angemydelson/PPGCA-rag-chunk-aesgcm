@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-gratificacao-por-trabalhos-com-67bf9ea0
+source:
+  type: docx
+  size_bytes: 40490
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  GRATIFICAÇÃO
+    POR TRABALHOS COM.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  GRATIFICAÇÃO POR
+    TRABALHOS COM.docx
+  sha256: 67bf9ea056d2dafb02ab4f298451676401d80ec5534b01488e8678bb6d74c8fc
+  filename: MANUAL DO SERVIDOR  GRATIFICAÇÃO POR TRABALHOS COM.docx
+  ext: .docx
+num_chunks: 15
+chunks_file: ../chunks/manual-do-servidor-gratificacao-por-trabalhos-com-67bf9ea0.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:28+00:00'

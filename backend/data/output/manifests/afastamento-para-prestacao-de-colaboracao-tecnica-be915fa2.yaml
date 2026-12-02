@@ -1,0 +1,18 @@
+doc_id: afastamento-para-prestacao-de-colaboracao-tecnica-be915fa2
+source:
+  type: docx
+  size_bytes: 38116
+  source_path: Manual do Servidor/Manual do Servidor/AFASTAMENTO PARA PRESTAÇÃO DE
+    COLABORAÇÃO TÉCNICA .docx
+  path: Manual do Servidor/Manual do Servidor/AFASTAMENTO PARA PRESTAÇÃO DE COLABORAÇÃO
+    TÉCNICA .docx
+  sha256: be915fa2df6fccef7adb0bc6172e2f39f5f22812f0a798278a91b29c5de72a5c
+  filename: AFASTAMENTO PARA PRESTAÇÃO DE COLABORAÇÃO TÉCNICA .docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/afastamento-para-prestacao-de-colaboracao-tecnica-be915fa2.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

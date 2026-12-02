@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-cancelamento-de-ferias-portal-337a2f2e
+source:
+  type: docx
+  size_bytes: 38014
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  CANCELAMENTO DE
+    FÉRIAS  Portal .docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  CANCELAMENTO DE FÉRIAS  Portal
+    .docx
+  sha256: 337a2f2ec9151f62d8b418c8be795fb28c1490e95e86cef2c7d6ae816a8d2e83
+  filename: MANUAL DE CHEFIAS  CANCELAMENTO DE FÉRIAS  Portal .docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-de-chefias-cancelamento-de-ferias-portal-337a2f2e.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:22+00:00'

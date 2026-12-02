@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-auxilioalimentacao-portal-de-9aab85f3
+source:
+  type: docx
+  size_bytes: 38838
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOALIMENTAÇÃO  Portal
+    de .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOALIMENTAÇÃO  Portal
+    de .docx
+  sha256: 9aab85f303687a567e2348e94ff5555c52467dd787d4d6b741d433cb95980501
+  filename: MANUAL DO SERVIDOR  AUXÍLIOALIMENTAÇÃO  Portal de .docx
+  ext: .docx
+num_chunks: 7
+chunks_file: ../chunks/manual-do-servidor-auxilioalimentacao-portal-de-9aab85f3.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:26+00:00'

@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-remocao-de-oficio-portal-de-se-87d999e1
+source:
+  type: docx
+  size_bytes: 37830
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  REMOÇÃO DE OFÍCIO  Portal
+    de Se.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  REMOÇÃO DE OFÍCIO  Portal
+    de Se.docx
+  sha256: 87d999e115911c9d148ba841d8ccd63fcc1d3265206e3dc1c3674872cfa859bb
+  filename: MANUAL DE CHEFIAS  REMOÇÃO DE OFÍCIO  Portal de Se.docx
+  ext: .docx
+num_chunks: 2
+chunks_file: ../chunks/manual-de-chefias-remocao-de-oficio-portal-de-se-87d999e1.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

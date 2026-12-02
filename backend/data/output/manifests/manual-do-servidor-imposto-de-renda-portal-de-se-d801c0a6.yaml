@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-imposto-de-renda-portal-de-se-d801c0a6
+source:
+  type: docx
+  size_bytes: 37447
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  IMPOSTO DE
+    RENDA  Portal de Se.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  IMPOSTO DE RENDA  Portal
+    de Se.docx
+  sha256: d801c0a66e09152c4337f5e3019b1035bede3d24bb6380ee7fd58e18971bb035
+  filename: MANUAL DO SERVIDOR  IMPOSTO DE RENDA  Portal de Se.docx
+  ext: .docx
+num_chunks: 2
+chunks_file: ../chunks/manual-do-servidor-imposto-de-renda-portal-de-se-d801c0a6.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:28+00:00'

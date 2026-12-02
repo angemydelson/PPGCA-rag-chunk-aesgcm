@@ -1,0 +1,17 @@
+doc_id: manual-do-servidor-cadastro-de-dependente-portal-f9ec0e49
+source:
+  type: docx
+  size_bytes: 37574
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CADASTRO
+    DE DEPENDENTE  Portal.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CADASTRO DE DEPENDENTE  Portal.docx
+  sha256: f9ec0e4978f52b286c3219b7d1f8e8ea979a959719bfbce714a9aaf8494c7537
+  filename: MANUAL DO SERVIDOR  CADASTRO DE DEPENDENTE  Portal.docx
+  ext: .docx
+num_chunks: 2
+chunks_file: ../chunks/manual-do-servidor-cadastro-de-dependente-portal-f9ec0e49.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

@@ -1,0 +1,17 @@
+doc_id: manual-do-servidor-exames-medicos-periodicos-por-a558a8d9
+source:
+  type: docx
+  size_bytes: 39134
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  EXAMES MÉDICOS
+    PERIÓDICOS  Por.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  EXAMES MÉDICOS PERIÓDICOS  Por.docx
+  sha256: a558a8d92f7bf5c2c3dd21ff33a1f05fad8dd8c6f31ecd3ce6b460f954401b61
+  filename: MANUAL DO SERVIDOR  EXAMES MÉDICOS PERIÓDICOS  Por.docx
+  ext: .docx
+num_chunks: 8
+chunks_file: ../chunks/manual-do-servidor-exames-medicos-periodicos-por-a558a8d9.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:28+00:00'

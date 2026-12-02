@@ -1,0 +1,11 @@
+{
+  "total_chunks": 200,
+  "total_documents": 200,
+  "successfully_processed": 200,
+  "failed_count": 0,
+  "processing_time_seconds": 5.152368,
+  "embeddings_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "vector_store_path": "./chroma_db",
+  "collection_name": "document_embeddings",
+  "processed_at": "2025-11-10T14:57:47.882400"
+}

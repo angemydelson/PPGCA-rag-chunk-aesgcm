@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-termos-aditivos-e-desligamento-3c3c2a4f
+source:
+  type: docx
+  size_bytes: 38315
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  TERMOS ADITIVOS
+    E DESLIGAMENTO .docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  TERMOS ADITIVOS E DESLIGAMENTO
+    .docx
+  sha256: 3c3c2a4f1b9efd531f5e46b3fbfd48fd33f3a77aa51070a1355c2d26cd085d59
+  filename: MANUAL DE CHEFIAS  TERMOS ADITIVOS E DESLIGAMENTO .docx
+  ext: .docx
+num_chunks: 5
+chunks_file: ../chunks/manual-de-chefias-termos-aditivos-e-desligamento-3c3c2a4f.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

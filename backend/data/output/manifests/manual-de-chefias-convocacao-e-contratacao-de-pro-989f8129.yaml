@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-convocacao-e-contratacao-de-pro-989f8129
+source:
+  type: docx
+  size_bytes: 40658
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  CONVOCAÇÃO E CONTRATAÇÃO
+    DE PRO.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  CONVOCAÇÃO E CONTRATAÇÃO
+    DE PRO.docx
+  sha256: 989f8129d8a7a00b4689be9f7b8c6c458c426e1519866a1af91d3a76cf3ded79
+  filename: MANUAL DE CHEFIAS  CONVOCAÇÃO E CONTRATAÇÃO DE PRO.docx
+  ext: .docx
+num_chunks: 14
+chunks_file: ../chunks/manual-de-chefias-convocacao-e-contratacao-de-pro-989f8129.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:22+00:00'

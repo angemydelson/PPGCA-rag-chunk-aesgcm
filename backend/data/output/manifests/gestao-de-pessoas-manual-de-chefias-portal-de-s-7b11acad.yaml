@@ -1,0 +1,18 @@
+doc_id: gestao-de-pessoas-manual-de-chefias-portal-de-s-7b11acad
+source:
+  type: docx
+  size_bytes: 38332
+  source_path: Manual da Chefia/Manual da Chefia/Gestão de Pessoas  Manual de Chefias  Portal
+    de S.docx
+  path: Manual da Chefia/Manual da Chefia/Gestão de Pessoas  Manual de Chefias  Portal
+    de S.docx
+  sha256: 7b11acade3f81213f68efa2ce2ffb0c8352063bc08de8044753672535337bb7f
+  filename: Gestão de Pessoas  Manual de Chefias  Portal de S.docx
+  ext: .docx
+num_chunks: 6
+chunks_file: ../chunks/gestao-de-pessoas-manual-de-chefias-portal-de-s-7b11acad.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:22+00:00'

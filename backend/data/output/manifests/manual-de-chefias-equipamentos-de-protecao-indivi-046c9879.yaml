@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-equipamentos-de-protecao-indivi-046c9879
+source:
+  type: docx
+  size_bytes: 38842
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  EQUIPAMENTOS DE
+    PROTEÇÃO INDIVI.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  EQUIPAMENTOS DE PROTEÇÃO
+    INDIVI.docx
+  sha256: 046c98794977f75771829112f37b1466ce4b9d7559fe5903d9fd257d26e6b7fe
+  filename: MANUAL DE CHEFIAS  EQUIPAMENTOS DE PROTEÇÃO INDIVI.docx
+  ext: .docx
+num_chunks: 7
+chunks_file: ../chunks/manual-de-chefias-equipamentos-de-protecao-indivi-046c9879.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

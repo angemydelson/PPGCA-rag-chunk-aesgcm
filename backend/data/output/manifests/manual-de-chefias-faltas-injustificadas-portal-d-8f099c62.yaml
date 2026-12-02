@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-faltas-injustificadas-portal-d-8f099c62
+source:
+  type: docx
+  size_bytes: 38816
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  FALTAS INJUSTIFICADAS  Portal
+    d.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  FALTAS INJUSTIFICADAS  Portal
+    d.docx
+  sha256: 8f099c625cd008478c6ef02b9b2e888d6529fdcc7178438e4f474ce890fc4bf0
+  filename: MANUAL DE CHEFIAS  FALTAS INJUSTIFICADAS  Portal d.docx
+  ext: .docx
+num_chunks: 7
+chunks_file: ../chunks/manual-de-chefias-faltas-injustificadas-portal-d-8f099c62.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

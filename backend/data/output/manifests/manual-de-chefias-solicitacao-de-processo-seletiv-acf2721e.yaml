@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-solicitacao-de-processo-seletiv-acf2721e
+source:
+  type: docx
+  size_bytes: 39193
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  SOLICITAÇÃO DE
+    PROCESSO SELETIV.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  SOLICITAÇÃO DE PROCESSO
+    SELETIV.docx
+  sha256: acf2721e8f8ca61e7e17e57f51f9858c5136b3dc8ac5e0b8cb6b0636a3246e9f
+  filename: MANUAL DE CHEFIAS  SOLICITAÇÃO DE PROCESSO SELETIV.docx
+  ext: .docx
+num_chunks: 8
+chunks_file: ../chunks/manual-de-chefias-solicitacao-de-processo-seletiv-acf2721e.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

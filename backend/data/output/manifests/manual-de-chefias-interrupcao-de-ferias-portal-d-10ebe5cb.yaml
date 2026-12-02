@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-interrupcao-de-ferias-portal-d-10ebe5cb
+source:
+  type: docx
+  size_bytes: 38210
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  INTERRUPÇÃO DE
+    FÉRIAS  Portal d.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  INTERRUPÇÃO DE FÉRIAS  Portal
+    d.docx
+  sha256: 10ebe5cb1bff87b9113b2ba6452bc4c22f134bb722a6eee6e220157b52898b34
+  filename: MANUAL DE CHEFIAS  INTERRUPÇÃO DE FÉRIAS  Portal d.docx
+  ext: .docx
+num_chunks: 5
+chunks_file: ../chunks/manual-de-chefias-interrupcao-de-ferias-portal-d-10ebe5cb.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

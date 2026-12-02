@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-pleduca-afastamento-integral-d1229fd4
+source:
+  type: docx
+  size_bytes: 42255
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLEDUCA  AFASTAMENTO
+    INTEGRAL .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLEDUCA  AFASTAMENTO
+    INTEGRAL .docx
+  sha256: d1229fd4fb866332abd842337aef44a4c849a752549179ae008aec3b4fce88dd
+  filename: MANUAL DO SERVIDOR  PLEDUCA  AFASTAMENTO INTEGRAL .docx
+  ext: .docx
+num_chunks: 38
+chunks_file: ../chunks/manual-do-servidor-pleduca-afastamento-integral-d1229fd4.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:30+00:00'

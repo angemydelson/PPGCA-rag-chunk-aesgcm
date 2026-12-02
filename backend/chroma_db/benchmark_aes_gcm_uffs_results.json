@@ -1,0 +1,77 @@
+{
+  "chunks_dir": "data\\output\\chunks",
+  "microbenchmark": {
+    "n": 200,
+    "text_len": 800,
+    "encrypt_mean_s": 4.669502377510071e-06,
+    "encrypt_std_s": 1.913782828649371e-05,
+    "encrypt_mean_ms": 0.004669502377510071,
+    "decrypt_mean_s": 2.4144991766661405e-06,
+    "decrypt_std_s": 1.705100343978248e-06,
+    "decrypt_mean_ms": 0.0024144991766661406,
+    "ciphertext_b64_len": 1104
+  },
+  "baseline": {
+    "label": "baseline",
+    "encrypt_at_rest": false,
+    "ingest_wall_s": 43.82322920009028,
+    "ingest_stats": {
+      "total_chunks": 1202,
+      "total_documents": 1202,
+      "successfully_processed": 1202,
+      "failed_count": 0,
+      "processing_time_seconds": 43.826665,
+      "embed_time_seconds": 39.1592,
+      "encrypt_time_seconds": 0.0,
+      "store_time_seconds": 4.542,
+      "encrypt_at_rest": false,
+      "embeddings_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "vector_store_path": "C:\\Users\\Softex\\Documents\\Angemydelson-PPGCA\\Materias\\Criptografia\\Tema do Artigo\\IAgent_bot_IA-main\\IAgent_bot_IA-main\\backend\\chroma_db\\_bench_aes\\baseline",
+      "collection_name": "bench_baseline",
+      "processed_at": "2026-11-27T18:49:35.964485"
+    },
+    "query": "afastamento ferias estagio probatorio manual servidor UFFS",
+    "k": 5,
+    "runs": 5,
+    "hits_last": 5,
+    "search_mean_s": 0.02180822000373155,
+    "search_std_s": 0.014088676347236971,
+    "decrypt_mean_s": 1.573998015373945e-05,
+    "decrypt_std_s": 4.75428300100894e-06,
+    "search_plus_decrypt_mean_s": 0.02182395998388529
+  },
+  "aesgcm": {
+    "label": "aesgcm",
+    "encrypt_at_rest": true,
+    "ingest_wall_s": 48.98279449995607,
+    "ingest_stats": {
+      "total_chunks": 1202,
+      "total_documents": 1202,
+      "successfully_processed": 1202,
+      "failed_count": 0,
+      "processing_time_seconds": 48.987057,
+      "embed_time_seconds": 42.501,
+      "encrypt_time_seconds": 0.0172,
+      "store_time_seconds": 6.3732,
+      "encrypt_at_rest": true,
+      "embeddings_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "vector_store_path": "C:\\Users\\Softex\\Documents\\Angemydelson-PPGCA\\Materias\\Criptografia\\Tema do Artigo\\IAgent_bot_IA-main\\IAgent_bot_IA-main\\backend\\chroma_db\\_bench_aes\\aesgcm",
+      "collection_name": "bench_aesgcm",
+      "processed_at": "2026-11-27T18:50:25.995781"
+    },
+    "query": "afastamento ferias estagio probatorio manual servidor UFFS",
+    "k": 5,
+    "runs": 5,
+    "hits_last": 5,
+    "search_mean_s": 0.03130453997291625,
+    "search_std_s": 0.010866345795775086,
+    "decrypt_mean_s": 0.0002017799997702241,
+    "decrypt_std_s": 1.2947637448933534e-05,
+    "search_plus_decrypt_mean_s": 0.03150631997268647
+  },
+  "comparison": {
+    "ingest_delta_pct": 11.77,
+    "search_plus_decrypt_delta_pct": 44.37,
+    "encrypt_time_s_from_stats": 0.0172
+  }
+}

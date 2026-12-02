@@ -1,0 +1,1467 @@
+{
+  "generated_at": "2026-07-20T13:42:31+00:00",
+  "input_dir": "/mnt/c/Users/softex/Documents/IAgent_bot_IA/processed_chunks/data/input",
+  "output_base": "/mnt/c/Users/softex/Documents/IAgent_bot_IA/processed_chunks/data/output",
+  "chunking": {
+    "max_tokens": 400,
+    "overlap": 80,
+    "min_chunk_chars": 200
+  },
+  "supported_extensions": [
+    ".csv",
+    ".docx",
+    ".log",
+    ".md",
+    ".pdf",
+    ".pptx",
+    ".txt"
+  ],
+  "documents": [
+    {
+      "doc_id": "gestao-de-pessoas-manual-de-chefias-portal-de-s-7b11acad",
+      "filename": "Gestão de Pessoas  Manual de Chefias  Portal de S.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/Gestão de Pessoas  Manual de Chefias  Portal de S.docx",
+      "sha256": "7b11acade3f81213f68efa2ce2ffb0c8352063bc08de8044753672535337bb7f",
+      "type": "docx",
+      "num_chunks": 6,
+      "chunks_file": "chunks/gestao-de-pessoas-manual-de-chefias-portal-de-s-7b11acad.jsonl",
+      "manifest_file": "manifests/gestao-de-pessoas-manual-de-chefias-portal-de-s-7b11acad.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-adicional-de-insalubridade-ou-p-1633665e",
+      "filename": "MANUAL DE CHEFIAS  ADICIONAL DE INSALUBRIDADE OU P.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ADICIONAL DE INSALUBRIDADE OU P.docx",
+      "sha256": "1633665e8d6e34d47e9087ee219b04c5325ebbed023ea775cc125d89cb0e3d8d",
+      "type": "docx",
+      "num_chunks": 18,
+      "chunks_file": "chunks/manual-de-chefias-adicional-de-insalubridade-ou-p-1633665e.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-adicional-de-insalubridade-ou-p-1633665e.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-adicional-noturno-portal-de-se-ba1f92eb",
+      "filename": "MANUAL DE CHEFIAS  ADICIONAL NOTURNO  Portal de Se.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ADICIONAL NOTURNO  Portal de Se.docx",
+      "sha256": "ba1f92eb8bc0c0c43f80def86d0bcb689fbd860e147dab18307aa9fff59ac638",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-de-chefias-adicional-noturno-portal-de-se-ba1f92eb.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-adicional-noturno-portal-de-se-ba1f92eb.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-adicional-por-servico-extraordi-48f72975",
+      "filename": "MANUAL DE CHEFIAS  ADICIONAL POR SERVIÇO EXTRAORDI.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ADICIONAL POR SERVIÇO EXTRAORDI.docx",
+      "sha256": "48f72975156478f7ea4eabcb66512a7d98b15d1b657c2692c6a8fb7ebdafe31d",
+      "type": "docx",
+      "num_chunks": 10,
+      "chunks_file": "chunks/manual-de-chefias-adicional-por-servico-extraordi-48f72975.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-adicional-por-servico-extraordi-48f72975.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-avaliacao-de-desempenho-docente-b3ed10e9",
+      "filename": "MANUAL DE CHEFIAS  AVALIAÇÃO DE DESEMPENHO DOCENTE.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  AVALIAÇÃO DE DESEMPENHO DOCENTE.docx",
+      "sha256": "b3ed10e93dc4a65feca3203370b952b9a184b775950514b5e9fa06e3274a746a",
+      "type": "docx",
+      "num_chunks": 17,
+      "chunks_file": "chunks/manual-de-chefias-avaliacao-de-desempenho-docente-b3ed10e9.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-avaliacao-de-desempenho-docente-b3ed10e9.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-avaliacao-de-desempenho-docente-1-a6aa2215",
+      "filename": "MANUAL DE CHEFIAS  AVALIAÇÃO DE DESEMPENHO DOCENTE_1.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  AVALIAÇÃO DE DESEMPENHO DOCENTE_1.docx",
+      "sha256": "a6aa22154662bdef88b330c277c95919d7bac1c7811a7bbff8fb5963e78ff948",
+      "type": "docx",
+      "num_chunks": 9,
+      "chunks_file": "chunks/manual-de-chefias-avaliacao-de-desempenho-docente-1-a6aa2215.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-avaliacao-de-desempenho-docente-1-a6aa2215.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-cancelamento-de-ferias-portal-337a2f2e",
+      "filename": "MANUAL DE CHEFIAS  CANCELAMENTO DE FÉRIAS  Portal .docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  CANCELAMENTO DE FÉRIAS  Portal .docx",
+      "sha256": "337a2f2ec9151f62d8b418c8be795fb28c1490e95e86cef2c7d6ae816a8d2e83",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-de-chefias-cancelamento-de-ferias-portal-337a2f2e.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-cancelamento-de-ferias-portal-337a2f2e.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-contratacao-de-estagiario-para-b0ba0920",
+      "filename": "MANUAL DE CHEFIAS  CONTRATAÇÃO DE ESTAGIÁRIO PARA .docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  CONTRATAÇÃO DE ESTAGIÁRIO PARA .docx",
+      "sha256": "b0ba0920abf9be04cbab5e8e25a1c0df180458016ac6855c7e2edf935ddb555a",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-de-chefias-contratacao-de-estagiario-para-b0ba0920.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-contratacao-de-estagiario-para-b0ba0920.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-convocacao-e-contratacao-de-pro-989f8129",
+      "filename": "MANUAL DE CHEFIAS  CONVOCAÇÃO E CONTRATAÇÃO DE PRO.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  CONVOCAÇÃO E CONTRATAÇÃO DE PRO.docx",
+      "sha256": "989f8129d8a7a00b4689be9f7b8c6c458c426e1519866a1af91d3a76cf3ded79",
+      "type": "docx",
+      "num_chunks": 14,
+      "chunks_file": "chunks/manual-de-chefias-convocacao-e-contratacao-de-pro-989f8129.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-convocacao-e-contratacao-de-pro-989f8129.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-designacao-para-funcao-comissio-c88b0162",
+      "filename": "MANUAL DE CHEFIAS  DESIGNAÇÃO PARA FUNÇÃO COMISSIO.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  DESIGNAÇÃO PARA FUNÇÃO COMISSIO.docx",
+      "sha256": "c88b0162edb217f0f1923c5f39584465276e428a678c98d5dfaf6179bc71752a",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-de-chefias-designacao-para-funcao-comissio-c88b0162.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-designacao-para-funcao-comissio-c88b0162.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-designacao-para-funcao-gratific-8bf9fff6",
+      "filename": "MANUAL DE CHEFIAS  DESIGNAÇÃO PARA FUNÇÃO GRATIFIC.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  DESIGNAÇÃO PARA FUNÇÃO GRATIFIC.docx",
+      "sha256": "8bf9fff60f3137522a12a002c18426087c99fa17d59fa79e959a1ee9508765c7",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-de-chefias-designacao-para-funcao-gratific-8bf9fff6.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-designacao-para-funcao-gratific-8bf9fff6.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-dispensa-de-fg-e-fcc-portal-de-06434983",
+      "filename": "MANUAL DE CHEFIAS  DISPENSA DE FG E FCC  Portal de.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  DISPENSA DE FG E FCC  Portal de.docx",
+      "sha256": "06434983b1911c881d33f32399d50adf85b33227e0794dda641e9619c17a6c30",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-de-chefias-dispensa-de-fg-e-fcc-portal-de-06434983.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-dispensa-de-fg-e-fcc-portal-de-06434983.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-equipamentos-de-protecao-indivi-046c9879",
+      "filename": "MANUAL DE CHEFIAS  EQUIPAMENTOS DE PROTEÇÃO INDIVI.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  EQUIPAMENTOS DE PROTEÇÃO INDIVI.docx",
+      "sha256": "046c98794977f75771829112f37b1466ce4b9d7559fe5903d9fd257d26e6b7fe",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-de-chefias-equipamentos-de-protecao-indivi-046c9879.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-equipamentos-de-protecao-indivi-046c9879.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-estagio-probatorio-docente-par-fff0e423",
+      "filename": "MANUAL DE CHEFIAS  ESTÁGIO PROBATÓRIO DOCENTE  Par.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ESTÁGIO PROBATÓRIO DOCENTE  Par.docx",
+      "sha256": "fff0e42310f836e9cc416087b23cf62364b78665f50dc70ec81cd7ec3b2773e4",
+      "type": "docx",
+      "num_chunks": 10,
+      "chunks_file": "chunks/manual-de-chefias-estagio-probatorio-docente-par-fff0e423.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-estagio-probatorio-docente-par-fff0e423.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-estagio-probatorio-tecnico-admi-16cbf8dc",
+      "filename": "MANUAL DE CHEFIAS  ESTÁGIO PROBATÓRIO TÉCNICO ADMI.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ESTÁGIO PROBATÓRIO TÉCNICO ADMI.docx",
+      "sha256": "16cbf8dc05e253789dc5f4cfecb27e6ba51006cd036525a0bbc00ed0d348abc2",
+      "type": "docx",
+      "num_chunks": 16,
+      "chunks_file": "chunks/manual-de-chefias-estagio-probatorio-tecnico-admi-16cbf8dc.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-estagio-probatorio-tecnico-admi-16cbf8dc.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-exames-medicos-periodicos-port-efc0b645",
+      "filename": "MANUAL DE CHEFIAS  EXAMES MÉDICOS PERIÓDICOS  Port.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  EXAMES MÉDICOS PERIÓDICOS  Port.docx",
+      "sha256": "efc0b6455db5bb2a4736a4c84a74ce2f6ddc19a2684e41fc150b21695ba7942f",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-de-chefias-exames-medicos-periodicos-port-efc0b645.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-exames-medicos-periodicos-port-efc0b645.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-exoneracao-de-cd-portal-de-ser-87da48f9",
+      "filename": "MANUAL DE CHEFIAS  EXONERAÇÃO DE CD  Portal de Ser.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  EXONERAÇÃO DE CD  Portal de Ser.docx",
+      "sha256": "87da48f9817759fb4b8a06fb51e828cc4a967e12a9af8c640004905c841a9b3d",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-de-chefias-exoneracao-de-cd-portal-de-ser-87da48f9.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-exoneracao-de-cd-portal-de-ser-87da48f9.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-faltas-injustificadas-portal-d-8f099c62",
+      "filename": "MANUAL DE CHEFIAS  FALTAS INJUSTIFICADAS  Portal d.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  FALTAS INJUSTIFICADAS  Portal d.docx",
+      "sha256": "8f099c625cd008478c6ef02b9b2e888d6529fdcc7178438e4f474ce890fc4bf0",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-de-chefias-faltas-injustificadas-portal-d-8f099c62.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-faltas-injustificadas-portal-d-8f099c62.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-gestao-de-ferias-portal-de-ser-c1b5acd2",
+      "filename": "MANUAL DE CHEFIAS  GESTÃO DE FÉRIAS  Portal de Ser.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  GESTÃO DE FÉRIAS  Portal de Ser.docx",
+      "sha256": "c1b5acd27c46651dc74cc48c0aaa152083b28aa584684fcf532ff3666fd089de",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-de-chefias-gestao-de-ferias-portal-de-ser-c1b5acd2.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-gestao-de-ferias-portal-de-ser-c1b5acd2.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-gratificacao-por-trabalhos-com-37c79268",
+      "filename": "MANUAL DE CHEFIAS  GRATIFICAÇÃO POR TRABALHOS COM .docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  GRATIFICAÇÃO POR TRABALHOS COM .docx",
+      "sha256": "37c79268bec69558012ce3c509196df7d94bf3b5f69ee513593d20564e92585b",
+      "type": "docx",
+      "num_chunks": 13,
+      "chunks_file": "chunks/manual-de-chefias-gratificacao-por-trabalhos-com-37c79268.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-gratificacao-por-trabalhos-com-37c79268.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-interrupcao-de-ferias-portal-d-10ebe5cb",
+      "filename": "MANUAL DE CHEFIAS  INTERRUPÇÃO DE FÉRIAS  Portal d.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  INTERRUPÇÃO DE FÉRIAS  Portal d.docx",
+      "sha256": "10ebe5cb1bff87b9113b2ba6452bc4c22f134bb722a6eee6e220157b52898b34",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-de-chefias-interrupcao-de-ferias-portal-d-10ebe5cb.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-interrupcao-de-ferias-portal-d-10ebe5cb.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-licenca-para-tratar-de-interess-7dc38e0f",
+      "filename": "MANUAL DE CHEFIAS  LICENÇA PARA TRATAR DE INTERESS.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  LICENÇA PARA TRATAR DE INTERESS.docx",
+      "sha256": "7dc38e0fab34034e4f7b3ae62424c8f231ddbd540ae83eebb8f980475f866c53",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-de-chefias-licenca-para-tratar-de-interess-7dc38e0f.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-licenca-para-tratar-de-interess-7dc38e0f.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-licencas-para-tratamento-de-sau-eb1fff1d",
+      "filename": "MANUAL DE CHEFIAS  LICENÇAS PARA TRATAMENTO DE SAÚ.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  LICENÇAS PARA TRATAMENTO DE SAÚ.docx",
+      "sha256": "eb1fff1d376d269e9034e73be03a1c6ff718e1fb19ede001028196815e519cb8",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-de-chefias-licencas-para-tratamento-de-sau-eb1fff1d.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-licencas-para-tratamento-de-sau-eb1fff1d.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-nomeacao-de-servidor-efetivo-p-a1f04f53",
+      "filename": "MANUAL DE CHEFIAS  NOMEAÇÃO DE SERVIDOR EFETIVO  P.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  NOMEAÇÃO DE SERVIDOR EFETIVO  P.docx",
+      "sha256": "a1f04f53d31eb1898298bd739cf67ac091cbe182d215a9033d9611179ac8dbef",
+      "type": "docx",
+      "num_chunks": 12,
+      "chunks_file": "chunks/manual-de-chefias-nomeacao-de-servidor-efetivo-p-a1f04f53.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-nomeacao-de-servidor-efetivo-p-a1f04f53.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-nomeacao-para-cargo-de-direcao-acda4cd7",
+      "filename": "MANUAL DE CHEFIAS  NOMEAÇÃO PARA CARGO DE DIREÇÃO .docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  NOMEAÇÃO PARA CARGO DE DIREÇÃO .docx",
+      "sha256": "acda4cd72103cd39911d4fd1853cfa8def7dafee08034430caf6665570ce324e",
+      "type": "docx",
+      "num_chunks": 8,
+      "chunks_file": "chunks/manual-de-chefias-nomeacao-para-cargo-de-direcao-acda4cd7.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-nomeacao-para-cargo-de-direcao-acda4cd7.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-ocorrencias-de-assiduidade-por-4f5f8385",
+      "filename": "MANUAL DE CHEFIAS  OCORRÊNCIAS DE ASSIDUIDADE  Por.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  OCORRÊNCIAS DE ASSIDUIDADE  Por.docx",
+      "sha256": "4f5f838510e20158a53b432c7070ffce205b4b6599d89e841260ba1e874910af",
+      "type": "docx",
+      "num_chunks": 12,
+      "chunks_file": "chunks/manual-de-chefias-ocorrencias-de-assiduidade-por-4f5f8385.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-ocorrencias-de-assiduidade-por-4f5f8385.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-quadro-de-horarios-de-trabalho-e2cd9aa0",
+      "filename": "MANUAL DE CHEFIAS  QUADRO DE HORÁRIOS DE TRABALHO .docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  QUADRO DE HORÁRIOS DE TRABALHO .docx",
+      "sha256": "e2cd9aa034f07ae07bd8d75a8bfaf41f20aa0c2b9df6487911b767253a365658",
+      "type": "docx",
+      "num_chunks": 1,
+      "chunks_file": "chunks/manual-de-chefias-quadro-de-horarios-de-trabalho-e2cd9aa0.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-quadro-de-horarios-de-trabalho-e2cd9aa0.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-realizacao-de-processo-seletivo-73a9ae54",
+      "filename": "MANUAL DE CHEFIAS  REALIZAÇÃO DE PROCESSO SELETIVO.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  REALIZAÇÃO DE PROCESSO SELETIVO.docx",
+      "sha256": "73a9ae5466e28f016c52c2def756ba73383c8f37b5e7ba2ddfdd281e727cc0a9",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-de-chefias-realizacao-de-processo-seletivo-73a9ae54.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-realizacao-de-processo-seletivo-73a9ae54.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-registro-eletronico-de-ponto-p-73857f0c",
+      "filename": "MANUAL DE CHEFIAS  REGISTRO ELETRÔNICO DE PONTO  P.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  REGISTRO ELETRÔNICO DE PONTO  P.docx",
+      "sha256": "73857f0c3fb4e1fe1208d3fda577aaa23a538aeedd5342c69faba6259576bd2f",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-de-chefias-registro-eletronico-de-ponto-p-73857f0c.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-registro-eletronico-de-ponto-p-73857f0c.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-remocao-de-oficio-portal-de-se-87d999e1",
+      "filename": "MANUAL DE CHEFIAS  REMOÇÃO DE OFÍCIO  Portal de Se.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  REMOÇÃO DE OFÍCIO  Portal de Se.docx",
+      "sha256": "87d999e115911c9d148ba841d8ccd63fcc1d3265206e3dc1c3674872cfa859bb",
+      "type": "docx",
+      "num_chunks": 2,
+      "chunks_file": "chunks/manual-de-chefias-remocao-de-oficio-portal-de-se-87d999e1.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-remocao-de-oficio-portal-de-se-87d999e1.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-solicitacao-de-concurso-publico-7542384c",
+      "filename": "MANUAL DE CHEFIAS  SOLICITAÇÃO DE CONCURSO PÚBLICO.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  SOLICITAÇÃO DE CONCURSO PÚBLICO.docx",
+      "sha256": "7542384cfe3ed6c9f77a13269ecc4580a913b3df02bd8926c4f17c17c18577d6",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-de-chefias-solicitacao-de-concurso-publico-7542384c.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-solicitacao-de-concurso-publico-7542384c.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-solicitacao-de-inclusao-de-carg-bc94e8fe",
+      "filename": "MANUAL DE CHEFIAS  SOLICITAÇÃO DE INCLUSÃO DE CARG.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  SOLICITAÇÃO DE INCLUSÃO DE CARG.docx",
+      "sha256": "bc94e8fec333662a60afbf38de294ad5e9f072c0ca5328aa5f90f5728da5c1a1",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-de-chefias-solicitacao-de-inclusao-de-carg-bc94e8fe.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-solicitacao-de-inclusao-de-carg-bc94e8fe.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-solicitacao-de-processo-seletiv-acf2721e",
+      "filename": "MANUAL DE CHEFIAS  SOLICITAÇÃO DE PROCESSO SELETIV.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  SOLICITAÇÃO DE PROCESSO SELETIV.docx",
+      "sha256": "acf2721e8f8ca61e7e17e57f51f9858c5136b3dc8ac5e0b8cb6b0636a3246e9f",
+      "type": "docx",
+      "num_chunks": 8,
+      "chunks_file": "chunks/manual-de-chefias-solicitacao-de-processo-seletiv-acf2721e.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-solicitacao-de-processo-seletiv-acf2721e.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-substituicao-de-fg-fcc-e-cd-po-8a33e0d0",
+      "filename": "MANUAL DE CHEFIAS  SUBSTITUIÇÃO DE FG FCC E CD  Po.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  SUBSTITUIÇÃO DE FG FCC E CD  Po.docx",
+      "sha256": "8a33e0d087b55c5652a97cfa709f5ed14d66678f28190b76c521fe1bfb07c537",
+      "type": "docx",
+      "num_chunks": 12,
+      "chunks_file": "chunks/manual-de-chefias-substituicao-de-fg-fcc-e-cd-po-8a33e0d0.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-substituicao-de-fg-fcc-e-cd-po-8a33e0d0.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-termos-aditivos-e-desligamento-3c3c2a4f",
+      "filename": "MANUAL DE CHEFIAS  TERMOS ADITIVOS E DESLIGAMENTO .docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  TERMOS ADITIVOS E DESLIGAMENTO .docx",
+      "sha256": "3c3c2a4f1b9efd531f5e46b3fbfd48fd33f3a77aa51070a1355c2d26cd085d59",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-de-chefias-termos-aditivos-e-desligamento-3c3c2a4f.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-termos-aditivos-e-desligamento-3c3c2a4f.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-trabalho-voluntario-na-uffs-po-78cd6257",
+      "filename": "MANUAL DE CHEFIAS  TRABALHO VOLUNTÁRIO NA UFFS  Po.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  TRABALHO VOLUNTÁRIO NA UFFS  Po.docx",
+      "sha256": "78cd6257f290467729b9b974cc9757fce12c72d4173f3a7b9949995c931c7e8d",
+      "type": "docx",
+      "num_chunks": 1,
+      "chunks_file": "chunks/manual-de-chefias-trabalho-voluntario-na-uffs-po-78cd6257.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-trabalho-voluntario-na-uffs-po-78cd6257.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-pagina-inicial-e-lista-de-tema-c44912f9",
+      "filename": "MANUAL DE CHEFIAS PÁGINA INICIAL E LISTA DE TEMÁ.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS PÁGINA INICIAL E LISTA DE TEMÁ.docx",
+      "sha256": "c44912f9a4c68a5e759820adb1617f121917568164fbe852c66c1cf9737412a9",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-de-chefias-pagina-inicial-e-lista-de-tema-c44912f9.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-pagina-inicial-e-lista-de-tema-c44912f9.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-opcao-de-desconto-de-pss-plano-68eadef0",
+      "filename": "MANUAL DO SERVIDOR  OPÇÃO DE DESCONTO DE PSS PLANO.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/MANUAL DO SERVIDOR  OPÇÃO DE DESCONTO DE PSS PLANO.docx",
+      "sha256": "68eadef0c1c7cd0f6a9988761b15de681e8769e97ceee947054901ab3a83e27d",
+      "type": "docx",
+      "num_chunks": 6,
+      "chunks_file": "chunks/manual-do-servidor-opcao-de-desconto-de-pss-plano-68eadef0.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-opcao-de-desconto-de-pss-plano-68eadef0.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-estagio-probatorio-docente-para-4a96347b",
+      "filename": "Manual de Chefias  Estágio Probatório Docente para.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/Manual de Chefias  Estágio Probatório Docente para.docx",
+      "sha256": "4a96347bdfe286c317e27d8ab127236bf28b4f814f899c28d8a25c5aaf6897c1",
+      "type": "docx",
+      "num_chunks": 14,
+      "chunks_file": "chunks/manual-de-chefias-estagio-probatorio-docente-para-4a96347b.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-estagio-probatorio-docente-para-4a96347b.yaml"
+    },
+    {
+      "doc_id": "manual-de-chefias-estagio-probatorio-tae-para-ing-bc799d50",
+      "filename": "Manual de Chefias  Estágio Probatório TAE para ing.docx",
+      "source_path": "Manual da Chefia/Manual da Chefia/Manual de Chefias  Estágio Probatório TAE para ing.docx",
+      "sha256": "bc799d506fd44aba4e94e6ec1d126c22bf505dc4e67273118d82ba14425f1199",
+      "type": "docx",
+      "num_chunks": 14,
+      "chunks_file": "chunks/manual-de-chefias-estagio-probatorio-tae-para-ing-bc799d50.jsonl",
+      "manifest_file": "manifests/manual-de-chefias-estagio-probatorio-tae-para-ing-bc799d50.yaml"
+    },
+    {
+      "doc_id": "afastamento-para-prestacao-de-colaboracao-tecnica-be915fa2",
+      "filename": "AFASTAMENTO PARA PRESTAÇÃO DE COLABORAÇÃO TÉCNICA .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/AFASTAMENTO PARA PRESTAÇÃO DE COLABORAÇÃO TÉCNICA .docx",
+      "sha256": "be915fa2df6fccef7adb0bc6172e2f39f5f22812f0a798278a91b29c5de72a5c",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/afastamento-para-prestacao-de-colaboracao-tecnica-be915fa2.jsonl",
+      "manifest_file": "manifests/afastamento-para-prestacao-de-colaboracao-tecnica-be915fa2.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-abono-de-permanencia-portal-d-b2d92602",
+      "filename": "MANUAL DO SERVIDOR  ABONO DE PERMANÊNCIA  Portal d.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ABONO DE PERMANÊNCIA  Portal d.docx",
+      "sha256": "b2d9260240679a3842895fb6748788702c5c4db067fb791aaf37cdf179bb4ff8",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-abono-de-permanencia-portal-d-b2d92602.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-abono-de-permanencia-portal-d-b2d92602.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-acidente-em-servicoacidente-de-f65ef855",
+      "filename": "MANUAL DO SERVIDOR  ACIDENTE EM SERVIÇOACIDENTE DE.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ACIDENTE EM SERVIÇOACIDENTE DE.docx",
+      "sha256": "f65ef8557b9576168b84a85f52544492c5f7c4cf0652297ebac9c81b482ac8fc",
+      "type": "docx",
+      "num_chunks": 9,
+      "chunks_file": "chunks/manual-do-servidor-acidente-em-servicoacidente-de-f65ef855.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-acidente-em-servicoacidente-de-f65ef855.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-acumulo-de-cargos-empregos-ou-0ee9e4ef",
+      "filename": "MANUAL DO SERVIDOR  ACÚMULO DE CARGOS EMPREGOS OU .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ACÚMULO DE CARGOS EMPREGOS OU .docx",
+      "sha256": "0ee9e4ef3857e1b3a3e32d5dd83772ff9d8d06959798c748e4d9d3f63b911451",
+      "type": "docx",
+      "num_chunks": 9,
+      "chunks_file": "chunks/manual-do-servidor-acumulo-de-cargos-empregos-ou-0ee9e4ef.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-acumulo-de-cargos-empregos-ou-0ee9e4ef.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-adicional-de-insalubridade-ou-0cdd6620",
+      "filename": "MANUAL DO SERVIDOR  ADICIONAL DE INSALUBRIDADE OU .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ADICIONAL DE INSALUBRIDADE OU .docx",
+      "sha256": "0cdd6620990ea5dab4ad16329a1aa7fcedce4415e3635bfdddb305aba2fa3752",
+      "type": "docx",
+      "num_chunks": 18,
+      "chunks_file": "chunks/manual-do-servidor-adicional-de-insalubridade-ou-0cdd6620.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-adicional-de-insalubridade-ou-0cdd6620.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-adicional-noturno-portal-de-s-5468ff6d",
+      "filename": "MANUAL DO SERVIDOR  ADICIONAL NOTURNO  Portal de S.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ADICIONAL NOTURNO  Portal de S.docx",
+      "sha256": "5468ff6d6054de65b55673d0c8f71bb2bdb27516598e9d0263ed528ae9490a8a",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-adicional-noturno-portal-de-s-5468ff6d.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-adicional-noturno-portal-de-s-5468ff6d.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-afastamento-do-pais-portal-de-9bffaa74",
+      "filename": "MANUAL DO SERVIDOR  AFASTAMENTO DO PAÍS  Portal de.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO DO PAÍS  Portal de.docx",
+      "sha256": "9bffaa74ca647b57ca50317e9db59ec2117f1fe4ab86db06d032310288e320ae",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-afastamento-do-pais-portal-de-9bffaa74.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-afastamento-do-pais-portal-de-9bffaa74.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-afastamento-para-capacitacao-d-d75a737b",
+      "filename": "MANUAL DO SERVIDOR  AFASTAMENTO PARA CAPACITAÇÃO D.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO PARA CAPACITAÇÃO D.docx",
+      "sha256": "d75a737b7f75c0a6ff41b14469bb13d63c120c1da959f4398e8756de3fb327ce",
+      "type": "docx",
+      "num_chunks": 32,
+      "chunks_file": "chunks/manual-do-servidor-afastamento-para-capacitacao-d-d75a737b.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-afastamento-para-capacitacao-d-d75a737b.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-afastamento-para-exercicio-de-e5ecf443",
+      "filename": "MANUAL DO SERVIDOR  AFASTAMENTO PARA EXERCÍCIO DE .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO PARA EXERCÍCIO DE .docx",
+      "sha256": "e5ecf443ffe3c95a95e9d0a21580115b53bb912cd95daba1d416789b13b80eff",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-afastamento-para-exercicio-de-e5ecf443.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-afastamento-para-exercicio-de-e5ecf443.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-afastamento-para-participacao-a8d12c1a",
+      "filename": "MANUAL DO SERVIDOR  AFASTAMENTO PARA PARTICIPAÇÃO .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO PARA PARTICIPAÇÃO .docx",
+      "sha256": "a8d12c1a28e27f038fe7a35f8a924ddc91bff291e01b6e382d4862f77cf50114",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-do-servidor-afastamento-para-participacao-a8d12c1a.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-afastamento-para-participacao-a8d12c1a.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-alistamento-eleitoral-portal-86560a0f",
+      "filename": "MANUAL DO SERVIDOR  ALISTAMENTO ELEITORAL  Portal .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ALISTAMENTO ELEITORAL  Portal .docx",
+      "sha256": "86560a0f0148b3658f2943872ca42887bf431399932a63b9f965b3a59c4cedb3",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-do-servidor-alistamento-eleitoral-portal-86560a0f.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-alistamento-eleitoral-portal-86560a0f.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-alteracao-de-carga-horaria-me-e8698461",
+      "filename": "MANUAL DO SERVIDOR  ALTERAÇÃO DE CARGA HORÁRIA  MÉ.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ALTERAÇÃO DE CARGA HORÁRIA  MÉ.docx",
+      "sha256": "e86984610e259ecc0dc3e41d1a84daf79ee2c752ac283a12c3093e0ae635a619",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-alteracao-de-carga-horaria-me-e8698461.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-alteracao-de-carga-horaria-me-e8698461.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-alteracao-de-carga-horaria-te-13d5d100",
+      "filename": "MANUAL DO SERVIDOR  ALTERAÇÃO DE CARGA HORÁRIA  TÉ.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ALTERAÇÃO DE CARGA HORÁRIA  TÉ.docx",
+      "sha256": "13d5d10017c80141b60fd80d87d59ca3e7ceb5307bb8c71406aa21f1f7529982",
+      "type": "docx",
+      "num_chunks": 8,
+      "chunks_file": "chunks/manual-do-servidor-alteracao-de-carga-horaria-te-13d5d100.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-alteracao-de-carga-horaria-te-13d5d100.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-alteracao-de-lotacao-de-exerci-ff58421f",
+      "filename": "MANUAL DO SERVIDOR  ALTERAÇÃO DE LOTAÇÃO DE EXERCÍ.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ALTERAÇÃO DE LOTAÇÃO DE EXERCÍ.docx",
+      "sha256": "ff58421fcf5be5d99a143c91e2d590a2b898392306fc21ef307339bde5cb1239",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-do-servidor-alteracao-de-lotacao-de-exerci-ff58421f.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-alteracao-de-lotacao-de-exerci-ff58421f.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-alteracao-de-regime-de-trabalh-8ab81df4",
+      "filename": "MANUAL DO SERVIDOR  ALTERAÇÃO DE REGIME DE TRABALH.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ALTERAÇÃO DE REGIME DE TRABALH.docx",
+      "sha256": "8ab81df49c748be7bcc11a607448831fb3ffcbcc896e3b96c468073aa7111b4d",
+      "type": "docx",
+      "num_chunks": 1,
+      "chunks_file": "chunks/manual-do-servidor-alteracao-de-regime-de-trabalh-8ab81df4.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-alteracao-de-regime-de-trabalh-8ab81df4.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-aposentadoria-compulsoria-por-65db8477",
+      "filename": "MANUAL DO SERVIDOR  APOSENTADORIA COMPULSÓRIA  Por.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  APOSENTADORIA COMPULSÓRIA  Por.docx",
+      "sha256": "65db84773f8d2f2b94c6e51c2cdfa5442b490cc1f86b65fb13383b148222a98b",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-do-servidor-aposentadoria-compulsoria-por-65db8477.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-aposentadoria-compulsoria-por-65db8477.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-aposentadoria-por-incapacidade-9a2201b9",
+      "filename": "MANUAL DO SERVIDOR  APOSENTADORIA POR INCAPACIDADE.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  APOSENTADORIA POR INCAPACIDADE.docx",
+      "sha256": "9a2201b99a1f63103b32f32e908ff695d8166f569eca4c1710d9b960d1a37c10",
+      "type": "docx",
+      "num_chunks": 9,
+      "chunks_file": "chunks/manual-do-servidor-aposentadoria-por-incapacidade-9a2201b9.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-aposentadoria-por-incapacidade-9a2201b9.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-aposentadoria-voluntaria-regr-e95c3ccc",
+      "filename": "MANUAL DO SERVIDOR  APOSENTADORIA VOLUNTÁRIA  REGR.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  APOSENTADORIA VOLUNTÁRIA  REGR.docx",
+      "sha256": "e95c3ccc6fd541b0843ab847368d34d96201caed4d1ee20ea516e0f3602babe4",
+      "type": "docx",
+      "num_chunks": 10,
+      "chunks_file": "chunks/manual-do-servidor-aposentadoria-voluntaria-regr-e95c3ccc.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-aposentadoria-voluntaria-regr-e95c3ccc.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-aposentadoria-voluntaria-por-r-b056c261",
+      "filename": "MANUAL DO SERVIDOR  APOSENTADORIA VOLUNTÁRIA POR R.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  APOSENTADORIA VOLUNTÁRIA POR R.docx",
+      "sha256": "b056c2618507d2c010d93a6c818ce3de1543f6c71d8bafb2db7c3d2d4cd2e8f1",
+      "type": "docx",
+      "num_chunks": 13,
+      "chunks_file": "chunks/manual-do-servidor-aposentadoria-voluntaria-por-r-b056c261.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-aposentadoria-voluntaria-por-r-b056c261.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-atividade-esporadica-docente-e-7d793a11",
+      "filename": "MANUAL DO SERVIDOR  ATIVIDADE ESPORÁDICA DOCENTE E.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ATIVIDADE ESPORÁDICA DOCENTE E.docx",
+      "sha256": "7d793a11fcfab68d020b968afe3e7d5e2aad1c5676097d07ee9abba8afbb0655",
+      "type": "docx",
+      "num_chunks": 1,
+      "chunks_file": "chunks/manual-do-servidor-atividade-esporadica-docente-e-7d793a11.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-atividade-esporadica-docente-e-7d793a11.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-atualizacao-de-dados-bancarios-9f128cd8",
+      "filename": "MANUAL DO SERVIDOR  ATUALIZAÇÃO DE DADOS BANCÁRIOS.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ATUALIZAÇÃO DE DADOS BANCÁRIOS.docx",
+      "sha256": "9f128cd88b6550c538fc69beadfebbf8c61e60e1c43c312a74f2f8615420626c",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-atualizacao-de-dados-bancarios-9f128cd8.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-atualizacao-de-dados-bancarios-9f128cd8.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-atualizacao-de-dados-pessoais-7716a54f",
+      "filename": "MANUAL DO SERVIDOR  ATUALIZAÇÃO DE DADOS PESSOAIS .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ATUALIZAÇÃO DE DADOS PESSOAIS .docx",
+      "sha256": "7716a54f6a61650944dfe3fc4c8f9ad3f9dc450601ee1506fd063e0dae30cfa9",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-atualizacao-de-dados-pessoais-7716a54f.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-atualizacao-de-dados-pessoais-7716a54f.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-auxilio-preescola-indireto-po-900c567c",
+      "filename": "MANUAL DO SERVIDOR  AUXÍLIO PRÉESCOLA INDIRETO  Po.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIO PRÉESCOLA INDIRETO  Po.docx",
+      "sha256": "900c567c29cab277adb6ef4dc9239d187ea81a574fc744916bda3c27f859ee04",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-do-servidor-auxilio-preescola-indireto-po-900c567c.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-auxilio-preescola-indireto-po-900c567c.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-auxilioalimentacao-portal-de-9aab85f3",
+      "filename": "MANUAL DO SERVIDOR  AUXÍLIOALIMENTAÇÃO  Portal de .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOALIMENTAÇÃO  Portal de .docx",
+      "sha256": "9aab85f303687a567e2348e94ff5555c52467dd787d4d6b741d433cb95980501",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-do-servidor-auxilioalimentacao-portal-de-9aab85f3.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-auxilioalimentacao-portal-de-9aab85f3.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-auxiliofuneral-portal-de-serv-68300d3b",
+      "filename": "MANUAL DO SERVIDOR  AUXÍLIOFUNERAL  Portal de Serv.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOFUNERAL  Portal de Serv.docx",
+      "sha256": "68300d3b9be175d33c1e08c1c436d3f871a3940ae6fbd23a84e0b99ca4534080",
+      "type": "docx",
+      "num_chunks": 9,
+      "chunks_file": "chunks/manual-do-servidor-auxiliofuneral-portal-de-serv-68300d3b.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-auxiliofuneral-portal-de-serv-68300d3b.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-auxiliomoradia-portal-de-serv-4987d6c4",
+      "filename": "MANUAL DO SERVIDOR  AUXÍLIOMORADIA  Portal de Serv.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOMORADIA  Portal de Serv.docx",
+      "sha256": "4987d6c42343d0e87e8c3dcf9fac03db4d1b13a153af6b40393596a4e0530d31",
+      "type": "docx",
+      "num_chunks": 8,
+      "chunks_file": "chunks/manual-do-servidor-auxiliomoradia-portal-de-serv-4987d6c4.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-auxiliomoradia-portal-de-serv-4987d6c4.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-auxilionatalidade-portal-de-s-262c1d2e",
+      "filename": "MANUAL DO SERVIDOR  AUXÍLIONATALIDADE  Portal de S.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIONATALIDADE  Portal de S.docx",
+      "sha256": "262c1d2ea10decf2eade983b31677dc206b5c07f960a7beacc2104027d18ca9e",
+      "type": "docx",
+      "num_chunks": 6,
+      "chunks_file": "chunks/manual-do-servidor-auxilionatalidade-portal-de-s-262c1d2e.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-auxilionatalidade-portal-de-s-262c1d2e.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-auxiliotransporte-portal-de-s-69861967",
+      "filename": "MANUAL DO SERVIDOR  AUXÍLIOTRANSPORTE  Portal de S.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIOTRANSPORTE  Portal de S.docx",
+      "sha256": "69861967b08bbe88b4434324f0fbdda401408b254eeb730d9217cc5e2a612649",
+      "type": "docx",
+      "num_chunks": 22,
+      "chunks_file": "chunks/manual-do-servidor-auxiliotransporte-portal-de-s-69861967.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-auxiliotransporte-portal-de-s-69861967.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-avaliacao-de-desempenho-docent-589c9423",
+      "filename": "MANUAL DO SERVIDOR  AVALIAÇÃO DE DESEMPENHO DOCENT.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AVALIAÇÃO DE DESEMPENHO DOCENT.docx",
+      "sha256": "589c9423d5dabbdb1ab3c352de986f896c06fa4d8db40ca7388f5c56e3dfddc1",
+      "type": "docx",
+      "num_chunks": 13,
+      "chunks_file": "chunks/manual-do-servidor-avaliacao-de-desempenho-docent-589c9423.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-avaliacao-de-desempenho-docent-589c9423.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-avaliacao-de-desempenho-docent-1-84b1a977",
+      "filename": "MANUAL DO SERVIDOR  AVALIAÇÃO DE DESEMPENHO DOCENT_1.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AVALIAÇÃO DE DESEMPENHO DOCENT_1.docx",
+      "sha256": "84b1a9773f35229a14c91bff15df7366a2628785559732b07bb616f414490820",
+      "type": "docx",
+      "num_chunks": 8,
+      "chunks_file": "chunks/manual-do-servidor-avaliacao-de-desempenho-docent-1-84b1a977.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-avaliacao-de-desempenho-docent-1-84b1a977.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-avaliacao-de-desempenho-dos-se-19e40096",
+      "filename": "MANUAL DO SERVIDOR  AVALIAÇÃO DE DESEMPENHO DOS SE.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AVALIAÇÃO DE DESEMPENHO DOS SE.docx",
+      "sha256": "19e40096d4dd5db9ea19bae1202a416f64fb91a7e3dec38a6ea637e6698a8bcf",
+      "type": "docx",
+      "num_chunks": 14,
+      "chunks_file": "chunks/manual-do-servidor-avaliacao-de-desempenho-dos-se-19e40096.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-avaliacao-de-desempenho-dos-se-19e40096.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-averbacao-de-tempo-de-contribu-b3f4737f",
+      "filename": "MANUAL DO SERVIDOR  AVERBAÇÃO DE TEMPO DE CONTRIBU.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AVERBAÇÃO DE TEMPO DE CONTRIBU.docx",
+      "sha256": "b3f4737f003fe3a75e81c86e926f698f29a4b768772e3590641b0c47a41897ad",
+      "type": "docx",
+      "num_chunks": 18,
+      "chunks_file": "chunks/manual-do-servidor-averbacao-de-tempo-de-contribu-b3f4737f.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-averbacao-de-tempo-de-contribu-b3f4737f.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-acao-de-desenvolvimento-em-ser-eae4c205",
+      "filename": "MANUAL DO SERVIDOR  AÇÃO DE DESENVOLVIMENTO EM SER.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AÇÃO DE DESENVOLVIMENTO EM SER.docx",
+      "sha256": "eae4c20513e5bfb3a5357f653e987363fcee890f8eeee4b9d4b57b583fd67f9b",
+      "type": "docx",
+      "num_chunks": 25,
+      "chunks_file": "chunks/manual-do-servidor-acao-de-desenvolvimento-em-ser-eae4c205.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-acao-de-desenvolvimento-em-ser-eae4c205.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-cadastro-de-dependente-portal-f9ec0e49",
+      "filename": "MANUAL DO SERVIDOR  CADASTRO DE DEPENDENTE  Portal.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CADASTRO DE DEPENDENTE  Portal.docx",
+      "sha256": "f9ec0e4978f52b286c3219b7d1f8e8ea979a959719bfbce714a9aaf8494c7537",
+      "type": "docx",
+      "num_chunks": 2,
+      "chunks_file": "chunks/manual-do-servidor-cadastro-de-dependente-portal-f9ec0e49.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-cadastro-de-dependente-portal-f9ec0e49.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-certidao-negativa-de-encargos-91709ed8",
+      "filename": "MANUAL DO SERVIDOR  CERTIDÃO NEGATIVA DE ENCARGOS .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CERTIDÃO NEGATIVA DE ENCARGOS .docx",
+      "sha256": "91709ed8cb359955acaad12c15b0c1d1fad725e133519de60369ab7f4227d266",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-do-servidor-certidao-negativa-de-encargos-91709ed8.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-certidao-negativa-de-encargos-91709ed8.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-certidao-por-tempo-de-contribu-1f6e9478",
+      "filename": "MANUAL DO SERVIDOR  CERTIDÃO POR TEMPO DE CONTRIBU.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CERTIDÃO POR TEMPO DE CONTRIBU.docx",
+      "sha256": "1f6e9478a0a2873e00b8b6361fc40cb3898530cde5e9efefd02654be3430bcaa",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-do-servidor-certidao-por-tempo-de-contribu-1f6e9478.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-certidao-por-tempo-de-contribu-1f6e9478.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-cessao-e-requisicao-portal-de-f392282b",
+      "filename": "MANUAL DO SERVIDOR  CESSÃO E REQUISIÇÃO  Portal de.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CESSÃO E REQUISIÇÃO  Portal de.docx",
+      "sha256": "f392282b9d3b1a21f18ce9dd844366afe30e31bd55d6039d9a2258e15912c9e9",
+      "type": "docx",
+      "num_chunks": 12,
+      "chunks_file": "chunks/manual-do-servidor-cessao-e-requisicao-portal-de-f392282b.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-cessao-e-requisicao-portal-de-f392282b.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-comunicacao-de-ocorrencia-de-a-5b9cd0db",
+      "filename": "MANUAL DO SERVIDOR  COMUNICAÇÃO DE OCORRÊNCIA DE A.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  COMUNICAÇÃO DE OCORRÊNCIA DE A.docx",
+      "sha256": "5b9cd0dbdeeb9ff3c8a3a9ae106b1e07fdbfbaef047c7dc0a57d7c4eb1f81cb6",
+      "type": "docx",
+      "num_chunks": 1,
+      "chunks_file": "chunks/manual-do-servidor-comunicacao-de-ocorrencia-de-a-5b9cd0db.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-comunicacao-de-ocorrencia-de-a-5b9cd0db.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-consignacao-em-folha-de-pagame-87f18e0f",
+      "filename": "MANUAL DO SERVIDOR  CONSIGNAÇÃO EM FOLHA DE PAGAME.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CONSIGNAÇÃO EM FOLHA DE PAGAME.docx",
+      "sha256": "87f18e0fddb1e03911dbfdbcf8daa8e5cbd3acf500e8095f044476210dbe2de2",
+      "type": "docx",
+      "num_chunks": 13,
+      "chunks_file": "chunks/manual-do-servidor-consignacao-em-folha-de-pagame-87f18e0f.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-consignacao-em-folha-de-pagame-87f18e0f.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-cursos-de-capacitacao-formula-4a9ec60f",
+      "filename": "MANUAL DO SERVIDOR  CURSOS DE CAPACITAÇÃO  FORMULÁ.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CURSOS DE CAPACITAÇÃO  FORMULÁ.docx",
+      "sha256": "4a9ec60ff9b453b4103ced431dae43a8650443d31525464ce4640042eeaa6db8",
+      "type": "docx",
+      "num_chunks": 1,
+      "chunks_file": "chunks/manual-do-servidor-cursos-de-capacitacao-formula-4a9ec60f.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-cursos-de-capacitacao-formula-4a9ec60f.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-declaracao-de-comparecimento-a-bcb4a05c",
+      "filename": "MANUAL DO SERVIDOR  DECLARAÇÃO DE COMPARECIMENTO A.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  DECLARAÇÃO DE COMPARECIMENTO A.docx",
+      "sha256": "bcb4a05cb7ba34a8f535dac616e00422054ce8be6f3830a95195ea4ab485e389",
+      "type": "docx",
+      "num_chunks": 6,
+      "chunks_file": "chunks/manual-do-servidor-declaracao-de-comparecimento-a-bcb4a05c.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-declaracao-de-comparecimento-a-bcb4a05c.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-dependente-para-fins-de-abatim-80af1be1",
+      "filename": "MANUAL DO SERVIDOR  DEPENDENTE PARA FINS DE ABATIM.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  DEPENDENTE PARA FINS DE ABATIM.docx",
+      "sha256": "80af1be1e47b4be62ceb3522c8bd94035778b33bdbb44e829908a68813766a19",
+      "type": "docx",
+      "num_chunks": 6,
+      "chunks_file": "chunks/manual-do-servidor-dependente-para-fins-de-abatim-80af1be1.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-dependente-para-fins-de-abatim-80af1be1.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-dependente-para-fins-de-licenc-a76fbdba",
+      "filename": "MANUAL DO SERVIDOR  DEPENDENTE PARA FINS DE LICENÇ.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  DEPENDENTE PARA FINS DE LICENÇ.docx",
+      "sha256": "a76fbdbaffd456d4b98affa85a5ca277b866e125dfd0fb43078e98a0cd070aa0",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-do-servidor-dependente-para-fins-de-licenc-a76fbdba.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-dependente-para-fins-de-licenc-a76fbdba.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-doacao-de-sangue-portal-de-se-62da2037",
+      "filename": "MANUAL DO SERVIDOR  DOAÇÃO DE SANGUE  Portal de Se.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  DOAÇÃO DE SANGUE  Portal de Se.docx",
+      "sha256": "62da2037bab4351038882e88ca8566cb929eb890f20bb306abaf0b22a03ba64a",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-do-servidor-doacao-de-sangue-portal-de-se-62da2037.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-doacao-de-sangue-portal-de-se-62da2037.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-equipamentos-de-protecao-indiv-bc95c2dd",
+      "filename": "MANUAL DO SERVIDOR  EQUIPAMENTOS DE PROTEÇÃO INDIV.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  EQUIPAMENTOS DE PROTEÇÃO INDIV.docx",
+      "sha256": "bc95c2dd35c0013272db97dc8d9a0e28bf18b96158554fccead00a32f125bc9d",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-do-servidor-equipamentos-de-protecao-indiv-bc95c2dd.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-equipamentos-de-protecao-indiv-bc95c2dd.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-estagio-probatorio-docente-pa-11edab39",
+      "filename": "MANUAL DO SERVIDOR  ESTÁGIO PROBATÓRIO DOCENTE  Pa.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ESTÁGIO PROBATÓRIO DOCENTE  Pa.docx",
+      "sha256": "11edab3905fed08adf039fc123a82c29d1b56c3762844a23d33b37ab7bec20b4",
+      "type": "docx",
+      "num_chunks": 8,
+      "chunks_file": "chunks/manual-do-servidor-estagio-probatorio-docente-pa-11edab39.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-estagio-probatorio-docente-pa-11edab39.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-estagio-probatorio-tecnico-adm-cef46c84",
+      "filename": "MANUAL DO SERVIDOR  ESTÁGIO PROBATÓRIO TÉCNICO ADM.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ESTÁGIO PROBATÓRIO TÉCNICO ADM.docx",
+      "sha256": "cef46c840d9b24999663181d438442087cb8ef082e7e682bc8c319e3642961b3",
+      "type": "docx",
+      "num_chunks": 10,
+      "chunks_file": "chunks/manual-do-servidor-estagio-probatorio-tecnico-adm-cef46c84.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-estagio-probatorio-tecnico-adm-cef46c84.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-exames-medicos-periodicos-por-a558a8d9",
+      "filename": "MANUAL DO SERVIDOR  EXAMES MÉDICOS PERIÓDICOS  Por.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  EXAMES MÉDICOS PERIÓDICOS  Por.docx",
+      "sha256": "a558a8d92f7bf5c2c3dd21ff33a1f05fad8dd8c6f31ecd3ce6b460f954401b61",
+      "type": "docx",
+      "num_chunks": 8,
+      "chunks_file": "chunks/manual-do-servidor-exames-medicos-periodicos-por-a558a8d9.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-exames-medicos-periodicos-por-a558a8d9.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-funpresp-portal-de-servicos-eda4fe3a",
+      "filename": "MANUAL DO SERVIDOR  FUNPRESP  Portal de Serviços  .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  FUNPRESP  Portal de Serviços  .docx",
+      "sha256": "eda4fe3a3372938f7b0343614e39c6b9550c8fe3d7782332682274a7187f7cf7",
+      "type": "docx",
+      "num_chunks": 1,
+      "chunks_file": "chunks/manual-do-servidor-funpresp-portal-de-servicos-eda4fe3a.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-funpresp-portal-de-servicos-eda4fe3a.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-gratificacao-por-encargo-de-cu-368c52e8",
+      "filename": "MANUAL DO SERVIDOR  GRATIFICAÇÃO POR ENCARGO DE CU.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  GRATIFICAÇÃO POR ENCARGO DE CU.docx",
+      "sha256": "368c52e8fb2b57c03fc8934ddc39e985ece1a3a8c79a0517037976361450aacf",
+      "type": "docx",
+      "num_chunks": 22,
+      "chunks_file": "chunks/manual-do-servidor-gratificacao-por-encargo-de-cu-368c52e8.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-gratificacao-por-encargo-de-cu-368c52e8.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-gratificacao-por-trabalhos-com-67bf9ea0",
+      "filename": "MANUAL DO SERVIDOR  GRATIFICAÇÃO POR TRABALHOS COM.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  GRATIFICAÇÃO POR TRABALHOS COM.docx",
+      "sha256": "67bf9ea056d2dafb02ab4f298451676401d80ec5534b01488e8678bb6d74c8fc",
+      "type": "docx",
+      "num_chunks": 15,
+      "chunks_file": "chunks/manual-do-servidor-gratificacao-por-trabalhos-com-67bf9ea0.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-gratificacao-por-trabalhos-com-67bf9ea0.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-horario-especial-de-servidor-e-eeb6ad49",
+      "filename": "MANUAL DO SERVIDOR  HORÁRIO ESPECIAL DE SERVIDOR E.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  HORÁRIO ESPECIAL DE SERVIDOR E.docx",
+      "sha256": "eeb6ad49e7404353ae1081adec3b9e91f4e078896d5ef8f4654cb480d006baf2",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-do-servidor-horario-especial-de-servidor-e-eeb6ad49.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-horario-especial-de-servidor-e-eeb6ad49.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-horario-especial-para-servidor-d384d69d",
+      "filename": "MANUAL DO SERVIDOR  HORÁRIO ESPECIAL PARA SERVIDOR.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  HORÁRIO ESPECIAL PARA SERVIDOR.docx",
+      "sha256": "d384d69d61639d0b6a90e8b89416a18469c714fe6f3bc5a50c238fd2c5ccdde8",
+      "type": "docx",
+      "num_chunks": 8,
+      "chunks_file": "chunks/manual-do-servidor-horario-especial-para-servidor-d384d69d.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-horario-especial-para-servidor-d384d69d.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-imposto-de-renda-portal-de-se-d801c0a6",
+      "filename": "MANUAL DO SERVIDOR  IMPOSTO DE RENDA  Portal de Se.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  IMPOSTO DE RENDA  Portal de Se.docx",
+      "sha256": "d801c0a66e09152c4337f5e3019b1035bede3d24bb6380ee7fd58e18971bb035",
+      "type": "docx",
+      "num_chunks": 2,
+      "chunks_file": "chunks/manual-do-servidor-imposto-de-renda-portal-de-se-d801c0a6.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-imposto-de-renda-portal-de-se-d801c0a6.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-incentivo-a-qualificacao-port-84e40be2",
+      "filename": "MANUAL DO SERVIDOR  INCENTIVO À QUALIFICAÇÃO  Port.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  INCENTIVO À QUALIFICAÇÃO  Port.docx",
+      "sha256": "84e40be22b372d19a4258d617294bd519876d3b0b6b6e9af83787763b739afeb",
+      "type": "docx",
+      "num_chunks": 12,
+      "chunks_file": "chunks/manual-do-servidor-incentivo-a-qualificacao-port-84e40be2.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-incentivo-a-qualificacao-port-84e40be2.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-indenizacao-de-transporte-por-941e39ab",
+      "filename": "MANUAL DO SERVIDOR  INDENIZAÇÃO DE TRANSPORTE  Por.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  INDENIZAÇÃO DE TRANSPORTE  Por.docx",
+      "sha256": "941e39abbf8b93372238e68f40c5541a9bcc051d7eb94187a8ff5780e5906ba3",
+      "type": "docx",
+      "num_chunks": 6,
+      "chunks_file": "chunks/manual-do-servidor-indenizacao-de-transporte-por-941e39ab.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-indenizacao-de-transporte-por-941e39ab.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-juri-ou-outros-servicos-obriga-492119ef",
+      "filename": "MANUAL DO SERVIDOR  JÚRI OU OUTROS SERVIÇOS OBRIGA.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  JÚRI OU OUTROS SERVIÇOS OBRIGA.docx",
+      "sha256": "492119efc3eb689938c5e0a4c63694331b5b0969318d1437a79f643dbb5ec2d8",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-juri-ou-outros-servicos-obriga-492119ef.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-juri-ou-outros-servicos-obriga-492119ef.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-aoa-adotante-portal-d-6432ef75",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA AOÀ ADOTANTE  Portal d.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA AOÀ ADOTANTE  Portal d.docx",
+      "sha256": "6432ef759c28ba4644512d728f4ada11ac175535994204840f2b6648a6e91ac8",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-licenca-aoa-adotante-portal-d-6432ef75.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-aoa-adotante-portal-d-6432ef75.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-para-atividade-politic-5b6cc1d4",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA PARA ATIVIDADE POLÍTIC.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA PARA ATIVIDADE POLÍTIC.docx",
+      "sha256": "5b6cc1d4b30ac4e570a2e6644a44bbe5380e0587eeadebbf743a0ae6f2f4250a",
+      "type": "docx",
+      "num_chunks": 12,
+      "chunks_file": "chunks/manual-do-servidor-licenca-para-atividade-politic-5b6cc1d4.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-para-atividade-politic-5b6cc1d4.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-para-capacitacao-lc-ca7d39b1",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA PARA CAPACITAÇÃO  LC  .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA PARA CAPACITAÇÃO  LC  .docx",
+      "sha256": "ca7d39b13da1fa739add51fe1730a54b6ac4261668b9907c219fddd7102886f4",
+      "type": "docx",
+      "num_chunks": 36,
+      "chunks_file": "chunks/manual-do-servidor-licenca-para-capacitacao-lc-ca7d39b1.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-para-capacitacao-lc-ca7d39b1.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-para-tratamento-de-sau-473483e3",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA PARA TRATAMENTO DE SAÚ.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA PARA TRATAMENTO DE SAÚ.docx",
+      "sha256": "473483e38e57edceacd08fca7358c78514f5702f16a166c9c2cb47ed8c0ea4fd",
+      "type": "docx",
+      "num_chunks": 15,
+      "chunks_file": "chunks/manual-do-servidor-licenca-para-tratamento-de-sau-473483e3.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-para-tratamento-de-sau-473483e3.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-para-tratar-de-interes-ce51d209",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA PARA TRATAR DE INTERES.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA PARA TRATAR DE INTERES.docx",
+      "sha256": "ce51d209e78c0dcda4e5cf19a419f885186b1fdf9e594b03e054ae6796374cf8",
+      "type": "docx",
+      "num_chunks": 8,
+      "chunks_file": "chunks/manual-do-servidor-licenca-para-tratar-de-interes-ce51d209.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-para-tratar-de-interes-ce51d209.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-paternidade-portal-de-9f46fd0c",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA PATERNIDADE  Portal de.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA PATERNIDADE  Portal de.docx",
+      "sha256": "9f46fd0cf7bd86f7cdef021e4389712cdcbdb9d8960ce3f8b8ca2f15847ecd63",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-do-servidor-licenca-paternidade-portal-de-9f46fd0c.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-paternidade-portal-de-9f46fd0c.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-por-motivo-de-afastame-44885ce5",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE AFASTAME.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE AFASTAME.docx",
+      "sha256": "44885ce510d9f1e61b4a9ab0d508654c64688eba05810a356d4bf05025fa3268",
+      "type": "docx",
+      "num_chunks": 10,
+      "chunks_file": "chunks/manual-do-servidor-licenca-por-motivo-de-afastame-44885ce5.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-por-motivo-de-afastame-44885ce5.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-por-motivo-de-afastame-1-7a3ff073",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE AFASTAME_1.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE AFASTAME_1.docx",
+      "sha256": "7a3ff073a1882ed3957a42c808493bd9c18ac83d9cf8ec911eff0f54f49cdaaa",
+      "type": "docx",
+      "num_chunks": 9,
+      "chunks_file": "chunks/manual-do-servidor-licenca-por-motivo-de-afastame-1-7a3ff073.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-por-motivo-de-afastame-1-7a3ff073.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-por-motivo-de-casament-2c664f25",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE CASAMENT.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE CASAMENT.docx",
+      "sha256": "2c664f258b28413a33daa7a8a68208339fd0ff4854a1cf7d0c734631a50d53db",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-do-servidor-licenca-por-motivo-de-casament-2c664f25.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-por-motivo-de-casament-2c664f25.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-por-motivo-de-doenca-e-3f0637ee",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE DOENÇA E.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE DOENÇA E.docx",
+      "sha256": "3f0637ee4dc2646b2ef1999132dae440cce1f71f0e50056ee88e04c62c3eeba9",
+      "type": "docx",
+      "num_chunks": 12,
+      "chunks_file": "chunks/manual-do-servidor-licenca-por-motivo-de-doenca-e-3f0637ee.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-por-motivo-de-doenca-e-3f0637ee.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-por-motivo-de-falecime-e98510c5",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE FALECIME.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE FALECIME.docx",
+      "sha256": "e98510c5f1c320f7aca7ba0da3f17bb06cab5e7dbe4304f379641b63df521205",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-licenca-por-motivo-de-falecime-e98510c5.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-por-motivo-de-falecime-e98510c5.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-a-gestante-concessao-2cc7447a",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA À GESTANTE  CONCESSÃO .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA À GESTANTE  CONCESSÃO .docx",
+      "sha256": "2cc7447a3406be4f6a6b0fa1866414b2c1338758074926594067107ce44d0068",
+      "type": "docx",
+      "num_chunks": 8,
+      "chunks_file": "chunks/manual-do-servidor-licenca-a-gestante-concessao-2cc7447a.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-a-gestante-concessao-2cc7447a.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-licenca-a-gestante-concessao-1-4638dbd6",
+      "filename": "MANUAL DO SERVIDOR  LICENÇA À GESTANTE  CONCESSÃO _1.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA À GESTANTE  CONCESSÃO _1.docx",
+      "sha256": "4638dbd6a8ea826e47c90182bfc03efcd2da30eca01be12b40fe92154231eda2",
+      "type": "docx",
+      "num_chunks": 6,
+      "chunks_file": "chunks/manual-do-servidor-licenca-a-gestante-concessao-1-4638dbd6.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-licenca-a-gestante-concessao-1-4638dbd6.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-manual-institucional-de-epi-p-3bc151e9",
+      "filename": "MANUAL DO SERVIDOR  MANUAL INSTITUCIONAL DE EPI  P.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  MANUAL INSTITUCIONAL DE EPI  P.docx",
+      "sha256": "3bc151e9f81c18976de1275179f2f5d2344fa7f16073e185fc9bc99d964c1532",
+      "type": "docx",
+      "num_chunks": 1,
+      "chunks_file": "chunks/manual-do-servidor-manual-institucional-de-epi-p-3bc151e9.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-manual-institucional-de-epi-p-3bc151e9.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-ocorrencias-de-assiduidade-po-d7f4ab07",
+      "filename": "MANUAL DO SERVIDOR  OCORRÊNCIAS DE ASSIDUIDADE  Po.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  OCORRÊNCIAS DE ASSIDUIDADE  Po.docx",
+      "sha256": "d7f4ab07cc1ebf5e1559ea44260d83651ced8dce1028f6bbcf47132616981593",
+      "type": "docx",
+      "num_chunks": 17,
+      "chunks_file": "chunks/manual-do-servidor-ocorrencias-de-assiduidade-po-d7f4ab07.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-ocorrencias-de-assiduidade-po-d7f4ab07.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-opcao-de-desconto-de-pss-plano-ec973cf2",
+      "filename": "MANUAL DO SERVIDOR  OPÇÃO DE DESCONTO DE PSS PLANO.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  OPÇÃO DE DESCONTO DE PSS PLANO.docx",
+      "sha256": "ec973cf22328e4fd5c9a730285772a3cff8c046e88b566421170bdcbe278a2d4",
+      "type": "docx",
+      "num_chunks": 6,
+      "chunks_file": "chunks/manual-do-servidor-opcao-de-desconto-de-pss-plano-ec973cf2.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-opcao-de-desconto-de-pss-plano-ec973cf2.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-pagamento-de-exercicios-anteri-5d2ca5ee",
+      "filename": "MANUAL DO SERVIDOR  PAGAMENTO DE EXERCÍCIOS ANTERI.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PAGAMENTO DE EXERCÍCIOS ANTERI.docx",
+      "sha256": "5d2ca5ee8e7d8acb1b0426c3016cf65f5989a37c757f1ce9e5014450eca1e208",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-do-servidor-pagamento-de-exercicios-anteri-5d2ca5ee.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-pagamento-de-exercicios-anteri-5d2ca5ee.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-pensao-alimenticia-portal-de-d3a74b46",
+      "filename": "MANUAL DO SERVIDOR  PENSÃO ALIMENTÍCIA  Portal de .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PENSÃO ALIMENTÍCIA  Portal de .docx",
+      "sha256": "d3a74b460f721ed8b8bffb64b2cd76ecd3299eb59bf7367094f2900eb37368be",
+      "type": "docx",
+      "num_chunks": 1,
+      "chunks_file": "chunks/manual-do-servidor-pensao-alimenticia-portal-de-d3a74b46.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-pensao-alimenticia-portal-de-d3a74b46.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-pensao-civil-portal-de-servic-836a6012",
+      "filename": "MANUAL DO SERVIDOR  PENSÃO CIVIL  Portal de Serviç.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PENSÃO CIVIL  Portal de Serviç.docx",
+      "sha256": "836a60129a9bbd869419d7b19433e219713eabc291c171e3e8b0e9ef01c106c6",
+      "type": "docx",
+      "num_chunks": 15,
+      "chunks_file": "chunks/manual-do-servidor-pensao-civil-portal-de-servic-836a6012.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-pensao-civil-portal-de-servic-836a6012.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-perguntas-frequentes-do-repsig-aa11b3f4",
+      "filename": "MANUAL DO SERVIDOR  PERGUNTAS FREQUENTES DO REPSIG.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PERGUNTAS FREQUENTES DO REPSIG.docx",
+      "sha256": "aa11b3f49888b77e32d2d674020b06428b8ff949b8cd6fb1c7718fe93ba66003",
+      "type": "docx",
+      "num_chunks": 24,
+      "chunks_file": "chunks/manual-do-servidor-perguntas-frequentes-do-repsig-aa11b3f4.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-perguntas-frequentes-do-repsig-aa11b3f4.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-plano-de-saude-assefaz-porta-f9487d1c",
+      "filename": "MANUAL DO SERVIDOR  PLANO DE SAÚDE  ASSEFAZ  Porta.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLANO DE SAÚDE  ASSEFAZ  Porta.docx",
+      "sha256": "f9487d1c8fa1036796f8d5fa7be8313f88084c570199e3dca300e8e9e306ac01",
+      "type": "docx",
+      "num_chunks": 6,
+      "chunks_file": "chunks/manual-do-servidor-plano-de-saude-assefaz-porta-f9487d1c.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-plano-de-saude-assefaz-porta-f9487d1c.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-plano-de-saude-ressarcimento-f74ede41",
+      "filename": "MANUAL DO SERVIDOR  PLANO DE SAÚDE  RESSARCIMENTO .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLANO DE SAÚDE  RESSARCIMENTO .docx",
+      "sha256": "f74ede416d230335ba257d1e0cb9ae5a3a12860cc26fef0850e1bd5118d9b5cd",
+      "type": "docx",
+      "num_chunks": 20,
+      "chunks_file": "chunks/manual-do-servidor-plano-de-saude-ressarcimento-f74ede41.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-plano-de-saude-ressarcimento-f74ede41.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-plano-de-saude-convenio-geap-a-6ec0f2bd",
+      "filename": "MANUAL DO SERVIDOR  PLANO DE SAÚDE CONVÊNIO GEAP A.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLANO DE SAÚDE CONVÊNIO GEAP A.docx",
+      "sha256": "6ec0f2bd2d8622e199685d3caf5bec399803981b4cfb7adb852fc9e6f85ccd2d",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-do-servidor-plano-de-saude-convenio-geap-a-6ec0f2bd.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-plano-de-saude-convenio-geap-a-6ec0f2bd.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-planos-de-saude-convenio-mini-4b05310d",
+      "filename": "MANUAL DO SERVIDOR  PLANOS DE SAÚDE  CONVÊNIO MINI.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLANOS DE SAÚDE  CONVÊNIO MINI.docx",
+      "sha256": "4b05310d333c190f25914994730d2f7bb9df65dd18811e307a2ad4541bfbea1b",
+      "type": "docx",
+      "num_chunks": 12,
+      "chunks_file": "chunks/manual-do-servidor-planos-de-saude-convenio-mini-4b05310d.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-planos-de-saude-convenio-mini-4b05310d.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-pleduca-afastamento-integral-d1229fd4",
+      "filename": "MANUAL DO SERVIDOR  PLEDUCA  AFASTAMENTO INTEGRAL .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLEDUCA  AFASTAMENTO INTEGRAL .docx",
+      "sha256": "d1229fd4fb866332abd842337aef44a4c849a752549179ae008aec3b4fce88dd",
+      "type": "docx",
+      "num_chunks": 38,
+      "chunks_file": "chunks/manual-do-servidor-pleduca-afastamento-integral-d1229fd4.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-pleduca-afastamento-integral-d1229fd4.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-pleduca-concessao-de-horas-p-c678c8be",
+      "filename": "MANUAL DO SERVIDOR  PLEDUCA  CONCESSÃO DE HORAS  P.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLEDUCA  CONCESSÃO DE HORAS  P.docx",
+      "sha256": "c678c8bef06729c0f181cd6e38ffeaac17ba2b3c1f59b46eefc47b51aaecb1ea",
+      "type": "docx",
+      "num_chunks": 22,
+      "chunks_file": "chunks/manual-do-servidor-pleduca-concessao-de-horas-p-c678c8be.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-pleduca-concessao-de-horas-p-c678c8be.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-programacaoreprogramacao-de-fe-af3840af",
+      "filename": "MANUAL DO SERVIDOR  PROGRAMAÇÃOREPROGRAMAÇÃO DE FÉ.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PROGRAMAÇÃOREPROGRAMAÇÃO DE FÉ.docx",
+      "sha256": "af3840affc8248c7ebdbd1687b10f8001beebaf1405e57bf10512c06532d3d4e",
+      "type": "docx",
+      "num_chunks": 11,
+      "chunks_file": "chunks/manual-do-servidor-programacaoreprogramacao-de-fe-af3840af.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-programacaoreprogramacao-de-fe-af3840af.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-progressao-e-promocao-na-carre-03c698ba",
+      "filename": "MANUAL DO SERVIDOR  PROGRESSÃO E PROMOÇÃO NA CARRE.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PROGRESSÃO E PROMOÇÃO NA CARRE.docx",
+      "sha256": "03c698bad87c2ef3f18311dd7f63de8c89eb6628730a660f1ade66908ca057e3",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-do-servidor-progressao-e-promocao-na-carre-03c698ba.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-progressao-e-promocao-na-carre-03c698ba.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-progressao-por-capacitacao-pro-5229c0e0",
+      "filename": "MANUAL DO SERVIDOR  PROGRESSÃO POR CAPACITAÇÃO PRO.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PROGRESSÃO POR CAPACITAÇÃO PRO.docx",
+      "sha256": "5229c0e0548c4cd2350410f9851ec875abfcaaaad71d46f4f10d5a351acc1158",
+      "type": "docx",
+      "num_chunks": 1,
+      "chunks_file": "chunks/manual-do-servidor-progressao-por-capacitacao-pro-5229c0e0.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-progressao-por-capacitacao-pro-5229c0e0.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-progressao-por-merito-profissi-10108783",
+      "filename": "MANUAL DO SERVIDOR  PROGRESSÃO POR MÉRITO PROFISSI.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PROGRESSÃO POR MÉRITO PROFISSI.docx",
+      "sha256": "101087835f0cd01cbd1d5dcf548113cae79d57b12d969e2aee52e2d4628a6aea",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-do-servidor-progressao-por-merito-profissi-10108783.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-progressao-por-merito-profissi-10108783.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-prorrogacao-da-licenca-aoa-ado-237ecf23",
+      "filename": "MANUAL DO SERVIDOR  PRORROGAÇÃO DA LICENÇA AOÀ ADO.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PRORROGAÇÃO DA LICENÇA AOÀ ADO.docx",
+      "sha256": "237ecf231b766f72385c672cebd1b98ec38eb1deedf8702f773c37c3350e65bb",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-prorrogacao-da-licenca-aoa-ado-237ecf23.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-prorrogacao-da-licenca-aoa-ado-237ecf23.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-prorrogacao-da-licenca-a-gesta-f1a4ce2e",
+      "filename": "MANUAL DO SERVIDOR  PRORROGAÇÃO DA LICENÇA À GESTA.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PRORROGAÇÃO DA LICENÇA À GESTA.docx",
+      "sha256": "f1a4ce2e9a63daee3710164c9a8e9bcfeb02bd2377cb001c51e3c4b39028327b",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-prorrogacao-da-licenca-a-gesta-f1a4ce2e.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-prorrogacao-da-licenca-a-gesta-f1a4ce2e.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-prorrogacao-de-licenca-paterni-fad73101",
+      "filename": "MANUAL DO SERVIDOR  PRORROGAÇÃO DE LICENÇA PATERNI.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PRORROGAÇÃO DE LICENÇA PATERNI.docx",
+      "sha256": "fad73101bc83a12502988902f21301922935d5b31fc083116655bc4d5cd936e5",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-prorrogacao-de-licenca-paterni-fad73101.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-prorrogacao-de-licenca-paterni-fad73101.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-recesso-de-final-de-ano-porta-df2280b6",
+      "filename": "MANUAL DO SERVIDOR  RECESSO DE FINAL DE ANO  Porta.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  RECESSO DE FINAL DE ANO  Porta.docx",
+      "sha256": "df2280b6718dc5bc4c8a935f8255202c75a3ad12ed98d616dc9d197fcb40dfa6",
+      "type": "docx",
+      "num_chunks": 9,
+      "chunks_file": "chunks/manual-do-servidor-recesso-de-final-de-ano-porta-df2280b6.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-recesso-de-final-de-ano-porta-df2280b6.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-redistribuicao-de-servidor-da-8b364efe",
+      "filename": "MANUAL DO SERVIDOR  REDISTRIBUIÇÃO DE  SERVIDOR DA.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REDISTRIBUIÇÃO DE  SERVIDOR DA.docx",
+      "sha256": "8b364efe38796e6a725cdd27eee833e8a911ef27cda9985a6e0dd039a89d01ff",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-do-servidor-redistribuicao-de-servidor-da-8b364efe.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-redistribuicao-de-servidor-da-8b364efe.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-redistribuicao-de-servidor-de-6f288370",
+      "filename": "MANUAL DO SERVIDOR  REDISTRIBUIÇÃO DE SERVIDOR DE .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REDISTRIBUIÇÃO DE SERVIDOR DE .docx",
+      "sha256": "6f28837040b904d92d5c1474c299abd1dfb288ae1c83806a975c7e00e20e8e89",
+      "type": "docx",
+      "num_chunks": 8,
+      "chunks_file": "chunks/manual-do-servidor-redistribuicao-de-servidor-de-6f288370.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-redistribuicao-de-servidor-de-6f288370.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-registro-eletronico-de-ponto-r-4a12d2cb",
+      "filename": "MANUAL DO SERVIDOR  REGISTRO ELETRÔNICO DE PONTO R.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REGISTRO ELETRÔNICO DE PONTO R.docx",
+      "sha256": "4a12d2cbcef4d1a3bf83dfe80015a2f379d41d985c64c34e2f498bd803765660",
+      "type": "docx",
+      "num_chunks": 3,
+      "chunks_file": "chunks/manual-do-servidor-registro-eletronico-de-ponto-r-4a12d2cb.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-registro-eletronico-de-ponto-r-4a12d2cb.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-remuneracao-extrasiape-portal-efa70314",
+      "filename": "MANUAL DO SERVIDOR  REMUNERAÇÃO EXTRASIAPE  Portal.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REMUNERAÇÃO EXTRASIAPE  Portal.docx",
+      "sha256": "efa70314553ee1435b67cb64667c6f20ca512417872a220e867546fd34f935ec",
+      "type": "docx",
+      "num_chunks": 10,
+      "chunks_file": "chunks/manual-do-servidor-remuneracao-extrasiape-portal-efa70314.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-remuneracao-extrasiape-portal-efa70314.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-requerimento-geral-portal-de-a6b97268",
+      "filename": "MANUAL DO SERVIDOR  REQUERIMENTO GERAL  Portal de .docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REQUERIMENTO GERAL  Portal de .docx",
+      "sha256": "a6b97268dec957f225da55354009697ad38082edb993be9d6755f959a80c64fc",
+      "type": "docx",
+      "num_chunks": 1,
+      "chunks_file": "chunks/manual-do-servidor-requerimento-geral-portal-de-a6b97268.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-requerimento-geral-portal-de-a6b97268.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-retribuicao-por-titulacao-por-9f32a915",
+      "filename": "MANUAL DO SERVIDOR  RETRIBUIÇÃO POR TITULAÇÃO  Por.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  RETRIBUIÇÃO POR TITULAÇÃO  Por.docx",
+      "sha256": "9f32a9154ec66ee09ea608d3b34efbd9822674ef5f0a9593ceecf5afd3a2a7be",
+      "type": "docx",
+      "num_chunks": 10,
+      "chunks_file": "chunks/manual-do-servidor-retribuicao-por-titulacao-por-9f32a915.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-retribuicao-por-titulacao-por-9f32a915.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-servico-eleitoral-portal-de-s-3b6fb35a",
+      "filename": "MANUAL DO SERVIDOR  SERVIÇO ELEITORAL  Portal de S.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  SERVIÇO ELEITORAL  Portal de S.docx",
+      "sha256": "3b6fb35aa61f84331c950c6cc2b1ef8c70b0c99c70c0ff6f15c04d6c66c577f5",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-do-servidor-servico-eleitoral-portal-de-s-3b6fb35a.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-servico-eleitoral-portal-de-s-3b6fb35a.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-vacancia-por-exoneracao-de-car-a4d972d8",
+      "filename": "MANUAL DO SERVIDOR  VACÂNCIA POR EXONERAÇÃO DE CAR.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  VACÂNCIA POR EXONERAÇÃO DE CAR.docx",
+      "sha256": "a4d972d856bbfc916a0bc99ab0891d8ba53c330c60e7a5d0e26fbe08ef4f2530",
+      "type": "docx",
+      "num_chunks": 4,
+      "chunks_file": "chunks/manual-do-servidor-vacancia-por-exoneracao-de-car-a4d972d8.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-vacancia-por-exoneracao-de-car-a4d972d8.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-vacancia-por-posse-em-outro-ca-766044f9",
+      "filename": "MANUAL DO SERVIDOR  VACÂNCIA POR POSSE EM OUTRO CA.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  VACÂNCIA POR POSSE EM OUTRO CA.docx",
+      "sha256": "766044f90e01bc3240493706d2f11275db4e9acf8888611bf16b7ec7864baac5",
+      "type": "docx",
+      "num_chunks": 5,
+      "chunks_file": "chunks/manual-do-servidor-vacancia-por-posse-em-outro-ca-766044f9.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-vacancia-por-posse-em-outro-ca-766044f9.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-pagina-inicial-e-lista-de-tem-7f7da9bb",
+      "filename": "MANUAL DO SERVIDOR PÁGINA INICIAL E LISTA DE TEM.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR PÁGINA INICIAL E LISTA DE TEM.docx",
+      "sha256": "7f7da9bbe5f9be3e7a7413cd2c7c9dd67173d4b7b14d9fa01e447ede406853d2",
+      "type": "docx",
+      "num_chunks": 7,
+      "chunks_file": "chunks/manual-do-servidor-pagina-inicial-e-lista-de-tem-7f7da9bb.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-pagina-inicial-e-lista-de-tem-7f7da9bb.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-ajuda-de-custo-portal-de-serv-0f0222fc",
+      "filename": "Manual do Servidor  Ajuda de Custo  Portal de Serv.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/Manual do Servidor  Ajuda de Custo  Portal de Serv.docx",
+      "sha256": "0f0222fc271da2c3257334341f3a2e88f22cbd283dec64f1c9346f1cee83a587",
+      "type": "docx",
+      "num_chunks": 10,
+      "chunks_file": "chunks/manual-do-servidor-ajuda-de-custo-portal-de-serv-0f0222fc.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-ajuda-de-custo-portal-de-serv-0f0222fc.yaml"
+    },
+    {
+      "doc_id": "manual-do-servidor-estagio-probatorio-tae-para-in-c6080168",
+      "filename": "Manual do Servidor  Estágio Probatório TAE para in.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/Manual do Servidor  Estágio Probatório TAE para in.docx",
+      "sha256": "c6080168364e0a463d6d0f86517c283ec2d33d6e3b26ca0c8113139cd86a2217",
+      "type": "docx",
+      "num_chunks": 12,
+      "chunks_file": "chunks/manual-do-servidor-estagio-probatorio-tae-para-in-c6080168.jsonl",
+      "manifest_file": "manifests/manual-do-servidor-estagio-probatorio-tae-para-in-c6080168.yaml"
+    },
+    {
+      "doc_id": "promocao-a-classe-d-titular-da-carreira-do-magiste-a1c122c6",
+      "filename": "PROMOÇÃO À CLASSE D TITULAR DA CARREIRA DO MAGISTÉ.docx",
+      "source_path": "Manual do Servidor/Manual do Servidor/PROMOÇÃO À CLASSE D TITULAR DA CARREIRA DO MAGISTÉ.docx",
+      "sha256": "a1c122c683365f5266b634a47b6098a9a3268ab6368f638ad775fa2b74b501a2",
+      "type": "docx",
+      "num_chunks": 9,
+      "chunks_file": "chunks/promocao-a-classe-d-titular-da-carreira-do-magiste-a1c122c6.jsonl",
+      "manifest_file": "manifests/promocao-a-classe-d-titular-da-carreira-do-magiste-a1c122c6.yaml"
+    }
+  ],
+  "stats": {
+    "total_documents": 144,
+    "total_chunks": 1202,
+    "failed_documents": 0
+  },
+  "errors": []
+}

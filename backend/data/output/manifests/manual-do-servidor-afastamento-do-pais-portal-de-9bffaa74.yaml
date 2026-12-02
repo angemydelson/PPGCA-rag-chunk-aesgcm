@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-afastamento-do-pais-portal-de-9bffaa74
+source:
+  type: docx
+  size_bytes: 38132
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO
+    DO PAÍS  Portal de.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AFASTAMENTO DO PAÍS  Portal
+    de.docx
+  sha256: 9bffaa74ca647b57ca50317e9db59ec2117f1fe4ab86db06d032310288e320ae
+  filename: MANUAL DO SERVIDOR  AFASTAMENTO DO PAÍS  Portal de.docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-do-servidor-afastamento-do-pais-portal-de-9bffaa74.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:25+00:00'

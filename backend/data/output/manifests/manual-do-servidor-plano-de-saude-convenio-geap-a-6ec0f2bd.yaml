@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-plano-de-saude-convenio-geap-a-6ec0f2bd
+source:
+  type: docx
+  size_bytes: 38858
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLANO DE
+    SAÚDE CONVÊNIO GEAP A.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLANO DE SAÚDE CONVÊNIO
+    GEAP A.docx
+  sha256: 6ec0f2bd2d8622e199685d3caf5bec399803981b4cfb7adb852fc9e6f85ccd2d
+  filename: MANUAL DO SERVIDOR  PLANO DE SAÚDE CONVÊNIO GEAP A.docx
+  ext: .docx
+num_chunks: 7
+chunks_file: ../chunks/manual-do-servidor-plano-de-saude-convenio-geap-a-6ec0f2bd.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:30+00:00'

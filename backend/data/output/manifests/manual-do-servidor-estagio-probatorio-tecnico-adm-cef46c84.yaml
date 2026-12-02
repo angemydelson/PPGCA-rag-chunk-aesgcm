@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-estagio-probatorio-tecnico-adm-cef46c84
+source:
+  type: docx
+  size_bytes: 39826
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ESTÁGIO PROBATÓRIO
+    TÉCNICO ADM.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ESTÁGIO PROBATÓRIO
+    TÉCNICO ADM.docx
+  sha256: cef46c840d9b24999663181d438442087cb8ef082e7e682bc8c319e3642961b3
+  filename: MANUAL DO SERVIDOR  ESTÁGIO PROBATÓRIO TÉCNICO ADM.docx
+  ext: .docx
+num_chunks: 10
+chunks_file: ../chunks/manual-do-servidor-estagio-probatorio-tecnico-adm-cef46c84.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:28+00:00'

@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-trabalho-voluntario-na-uffs-po-78cd6257
+source:
+  type: docx
+  size_bytes: 37090
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  TRABALHO VOLUNTÁRIO
+    NA UFFS  Po.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  TRABALHO VOLUNTÁRIO NA
+    UFFS  Po.docx
+  sha256: 78cd6257f290467729b9b974cc9757fce12c72d4173f3a7b9949995c931c7e8d
+  filename: MANUAL DE CHEFIAS  TRABALHO VOLUNTÁRIO NA UFFS  Po.docx
+  ext: .docx
+num_chunks: 1
+chunks_file: ../chunks/manual-de-chefias-trabalho-voluntario-na-uffs-po-78cd6257.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

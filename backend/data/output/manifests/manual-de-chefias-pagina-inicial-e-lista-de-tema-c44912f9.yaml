@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-pagina-inicial-e-lista-de-tema-c44912f9
+source:
+  type: docx
+  size_bytes: 38418
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS PÁGINA INICIAL
+    E LISTA DE TEMÁ.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS PÁGINA INICIAL E LISTA
+    DE TEMÁ.docx
+  sha256: c44912f9a4c68a5e759820adb1617f121917568164fbe852c66c1cf9737412a9
+  filename: MANUAL DE CHEFIAS PÁGINA INICIAL E LISTA DE TEMÁ.docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-de-chefias-pagina-inicial-e-lista-de-tema-c44912f9.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

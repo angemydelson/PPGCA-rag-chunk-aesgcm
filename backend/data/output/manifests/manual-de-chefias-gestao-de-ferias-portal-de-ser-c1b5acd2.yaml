@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-gestao-de-ferias-portal-de-ser-c1b5acd2
+source:
+  type: docx
+  size_bytes: 38792
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  GESTÃO DE FÉRIAS  Portal
+    de Ser.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  GESTÃO DE FÉRIAS  Portal
+    de Ser.docx
+  sha256: c1b5acd27c46651dc74cc48c0aaa152083b28aa584684fcf532ff3666fd089de
+  filename: MANUAL DE CHEFIAS  GESTÃO DE FÉRIAS  Portal de Ser.docx
+  ext: .docx
+num_chunks: 7
+chunks_file: ../chunks/manual-de-chefias-gestao-de-ferias-portal-de-ser-c1b5acd2.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-acao-de-desenvolvimento-em-ser-eae4c205
+source:
+  type: docx
+  size_bytes: 41825
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AÇÃO DE DESENVOLVIMENTO
+    EM SER.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AÇÃO DE DESENVOLVIMENTO
+    EM SER.docx
+  sha256: eae4c20513e5bfb3a5357f653e987363fcee890f8eeee4b9d4b57b583fd67f9b
+  filename: MANUAL DO SERVIDOR  AÇÃO DE DESENVOLVIMENTO EM SER.docx
+  ext: .docx
+num_chunks: 25
+chunks_file: ../chunks/manual-do-servidor-acao-de-desenvolvimento-em-ser-eae4c205.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

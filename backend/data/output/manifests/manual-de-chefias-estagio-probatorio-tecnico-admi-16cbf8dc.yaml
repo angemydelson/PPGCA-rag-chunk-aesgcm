@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-estagio-probatorio-tecnico-admi-16cbf8dc
+source:
+  type: docx
+  size_bytes: 40492
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ESTÁGIO PROBATÓRIO
+    TÉCNICO ADMI.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ESTÁGIO PROBATÓRIO TÉCNICO
+    ADMI.docx
+  sha256: 16cbf8dc05e253789dc5f4cfecb27e6ba51006cd036525a0bbc00ed0d348abc2
+  filename: MANUAL DE CHEFIAS  ESTÁGIO PROBATÓRIO TÉCNICO ADMI.docx
+  ext: .docx
+num_chunks: 16
+chunks_file: ../chunks/manual-de-chefias-estagio-probatorio-tecnico-admi-16cbf8dc.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

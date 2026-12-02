@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-plano-de-saude-ressarcimento-f74ede41
+source:
+  type: docx
+  size_bytes: 41192
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLANO DE
+    SAÚDE  RESSARCIMENTO .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PLANO DE SAÚDE  RESSARCIMENTO
+    .docx
+  sha256: f74ede416d230335ba257d1e0cb9ae5a3a12860cc26fef0850e1bd5118d9b5cd
+  filename: MANUAL DO SERVIDOR  PLANO DE SAÚDE  RESSARCIMENTO .docx
+  ext: .docx
+num_chunks: 20
+chunks_file: ../chunks/manual-do-servidor-plano-de-saude-ressarcimento-f74ede41.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:30+00:00'

@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-alteracao-de-lotacao-de-exerci-ff58421f
+source:
+  type: docx
+  size_bytes: 38024
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ALTERAÇÃO
+    DE LOTAÇÃO DE EXERCÍ.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ALTERAÇÃO DE LOTAÇÃO
+    DE EXERCÍ.docx
+  sha256: ff58421fcf5be5d99a143c91e2d590a2b898392306fc21ef307339bde5cb1239
+  filename: MANUAL DO SERVIDOR  ALTERAÇÃO DE LOTAÇÃO DE EXERCÍ.docx
+  ext: .docx
+num_chunks: 5
+chunks_file: ../chunks/manual-do-servidor-alteracao-de-lotacao-de-exerci-ff58421f.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:25+00:00'

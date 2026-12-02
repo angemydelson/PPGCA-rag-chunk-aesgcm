@@ -1,0 +1,17 @@
+doc_id: manual-do-servidor-ocorrencias-de-assiduidade-po-d7f4ab07
+source:
+  type: docx
+  size_bytes: 41446
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  OCORRÊNCIAS
+    DE ASSIDUIDADE  Po.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  OCORRÊNCIAS DE ASSIDUIDADE  Po.docx
+  sha256: d7f4ab07cc1ebf5e1559ea44260d83651ced8dce1028f6bbcf47132616981593
+  filename: MANUAL DO SERVIDOR  OCORRÊNCIAS DE ASSIDUIDADE  Po.docx
+  ext: .docx
+num_chunks: 17
+chunks_file: ../chunks/manual-do-servidor-ocorrencias-de-assiduidade-po-d7f4ab07.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:29+00:00'

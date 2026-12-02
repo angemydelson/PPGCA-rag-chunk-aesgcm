@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-prorrogacao-de-licenca-paterni-fad73101
+source:
+  type: docx
+  size_bytes: 38022
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PRORROGAÇÃO
+    DE LICENÇA PATERNI.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PRORROGAÇÃO DE LICENÇA
+    PATERNI.docx
+  sha256: fad73101bc83a12502988902f21301922935d5b31fc083116655bc4d5cd936e5
+  filename: MANUAL DO SERVIDOR  PRORROGAÇÃO DE LICENÇA PATERNI.docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-do-servidor-prorrogacao-de-licenca-paterni-fad73101.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:30+00:00'

@@ -1,0 +1,17 @@
+doc_id: manual-do-servidor-cursos-de-capacitacao-formula-4a9ec60f
+source:
+  type: docx
+  size_bytes: 37100
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CURSOS DE
+    CAPACITAÇÃO  FORMULÁ.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CURSOS DE CAPACITAÇÃO  FORMULÁ.docx
+  sha256: 4a9ec60ff9b453b4103ced431dae43a8650443d31525464ce4640042eeaa6db8
+  filename: MANUAL DO SERVIDOR  CURSOS DE CAPACITAÇÃO  FORMULÁ.docx
+  ext: .docx
+num_chunks: 1
+chunks_file: ../chunks/manual-do-servidor-cursos-de-capacitacao-formula-4a9ec60f.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

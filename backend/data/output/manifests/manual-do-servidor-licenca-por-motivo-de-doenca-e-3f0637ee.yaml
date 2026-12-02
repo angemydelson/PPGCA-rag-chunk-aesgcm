@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-licenca-por-motivo-de-doenca-e-3f0637ee
+source:
+  type: docx
+  size_bytes: 40101
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR
+    MOTIVO DE DOENÇA E.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA POR MOTIVO
+    DE DOENÇA E.docx
+  sha256: 3f0637ee4dc2646b2ef1999132dae440cce1f71f0e50056ee88e04c62c3eeba9
+  filename: MANUAL DO SERVIDOR  LICENÇA POR MOTIVO DE DOENÇA E.docx
+  ext: .docx
+num_chunks: 12
+chunks_file: ../chunks/manual-do-servidor-licenca-por-motivo-de-doenca-e-3f0637ee.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:29+00:00'

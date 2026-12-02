@@ -1,0 +1,17 @@
+doc_id: manual-de-chefias-ocorrencias-de-assiduidade-por-4f5f8385
+source:
+  type: docx
+  size_bytes: 40576
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  OCORRÊNCIAS DE
+    ASSIDUIDADE  Por.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  OCORRÊNCIAS DE ASSIDUIDADE  Por.docx
+  sha256: 4f5f838510e20158a53b432c7070ffce205b4b6599d89e841260ba1e874910af
+  filename: MANUAL DE CHEFIAS  OCORRÊNCIAS DE ASSIDUIDADE  Por.docx
+  ext: .docx
+num_chunks: 12
+chunks_file: ../chunks/manual-de-chefias-ocorrencias-de-assiduidade-por-4f5f8385.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

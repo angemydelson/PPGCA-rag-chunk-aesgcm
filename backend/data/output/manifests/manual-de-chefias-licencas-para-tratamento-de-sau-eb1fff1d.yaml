@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-licencas-para-tratamento-de-sau-eb1fff1d
+source:
+  type: docx
+  size_bytes: 37827
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  LICENÇAS PARA
+    TRATAMENTO DE SAÚ.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  LICENÇAS PARA TRATAMENTO
+    DE SAÚ.docx
+  sha256: eb1fff1d376d269e9034e73be03a1c6ff718e1fb19ede001028196815e519cb8
+  filename: MANUAL DE CHEFIAS  LICENÇAS PARA TRATAMENTO DE SAÚ.docx
+  ext: .docx
+num_chunks: 3
+chunks_file: ../chunks/manual-de-chefias-licencas-para-tratamento-de-sau-eb1fff1d.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

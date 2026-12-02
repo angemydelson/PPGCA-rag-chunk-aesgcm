@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-auxilionatalidade-portal-de-s-262c1d2e
+source:
+  type: docx
+  size_bytes: 38714
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIONATALIDADE  Portal
+    de S.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  AUXÍLIONATALIDADE  Portal
+    de S.docx
+  sha256: 262c1d2ea10decf2eade983b31677dc206b5c07f960a7beacc2104027d18ca9e
+  filename: MANUAL DO SERVIDOR  AUXÍLIONATALIDADE  Portal de S.docx
+  ext: .docx
+num_chunks: 6
+chunks_file: ../chunks/manual-do-servidor-auxilionatalidade-portal-de-s-262c1d2e.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:26+00:00'

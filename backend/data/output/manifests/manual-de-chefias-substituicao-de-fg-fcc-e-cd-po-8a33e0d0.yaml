@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-substituicao-de-fg-fcc-e-cd-po-8a33e0d0
+source:
+  type: docx
+  size_bytes: 40255
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  SUBSTITUIÇÃO DE
+    FG FCC E CD  Po.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  SUBSTITUIÇÃO DE FG FCC
+    E CD  Po.docx
+  sha256: 8a33e0d087b55c5652a97cfa709f5ed14d66678f28190b76c521fe1bfb07c537
+  filename: MANUAL DE CHEFIAS  SUBSTITUIÇÃO DE FG FCC E CD  Po.docx
+  ext: .docx
+num_chunks: 12
+chunks_file: ../chunks/manual-de-chefias-substituicao-de-fg-fcc-e-cd-po-8a33e0d0.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

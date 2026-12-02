@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-contratacao-de-estagiario-para-b0ba0920
+source:
+  type: docx
+  size_bytes: 38286
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  CONTRATAÇÃO DE
+    ESTAGIÁRIO PARA .docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  CONTRATAÇÃO DE ESTAGIÁRIO
+    PARA .docx
+  sha256: b0ba0920abf9be04cbab5e8e25a1c0df180458016ac6855c7e2edf935ddb555a
+  filename: MANUAL DE CHEFIAS  CONTRATAÇÃO DE ESTAGIÁRIO PARA .docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-de-chefias-contratacao-de-estagiario-para-b0ba0920.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:22+00:00'

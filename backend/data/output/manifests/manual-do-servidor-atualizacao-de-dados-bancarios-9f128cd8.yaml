@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-atualizacao-de-dados-bancarios-9f128cd8
+source:
+  type: docx
+  size_bytes: 38358
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ATUALIZAÇÃO
+    DE DADOS BANCÁRIOS.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ATUALIZAÇÃO DE DADOS
+    BANCÁRIOS.docx
+  sha256: 9f128cd88b6550c538fc69beadfebbf8c61e60e1c43c312a74f2f8615420626c
+  filename: MANUAL DO SERVIDOR  ATUALIZAÇÃO DE DADOS BANCÁRIOS.docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-do-servidor-atualizacao-de-dados-bancarios-9f128cd8.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:26+00:00'

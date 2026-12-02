@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-prorrogacao-da-licenca-a-gesta-f1a4ce2e
+source:
+  type: docx
+  size_bytes: 38241
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PRORROGAÇÃO
+    DA LICENÇA À GESTA.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PRORROGAÇÃO DA LICENÇA
+    À GESTA.docx
+  sha256: f1a4ce2e9a63daee3710164c9a8e9bcfeb02bd2377cb001c51e3c4b39028327b
+  filename: MANUAL DO SERVIDOR  PRORROGAÇÃO DA LICENÇA À GESTA.docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-do-servidor-prorrogacao-da-licenca-a-gesta-f1a4ce2e.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:30+00:00'

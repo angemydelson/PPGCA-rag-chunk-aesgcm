@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-exoneracao-de-cd-portal-de-ser-87da48f9
+source:
+  type: docx
+  size_bytes: 37573
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  EXONERAÇÃO DE
+    CD  Portal de Ser.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  EXONERAÇÃO DE CD  Portal
+    de Ser.docx
+  sha256: 87da48f9817759fb4b8a06fb51e828cc4a967e12a9af8c640004905c841a9b3d
+  filename: MANUAL DE CHEFIAS  EXONERAÇÃO DE CD  Portal de Ser.docx
+  ext: .docx
+num_chunks: 3
+chunks_file: ../chunks/manual-de-chefias-exoneracao-de-cd-portal-de-ser-87da48f9.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-alteracao-de-regime-de-trabalh-8ab81df4
+source:
+  type: docx
+  size_bytes: 37038
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ALTERAÇÃO
+    DE REGIME DE TRABALH.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ALTERAÇÃO DE REGIME
+    DE TRABALH.docx
+  sha256: 8ab81df49c748be7bcc11a607448831fb3ffcbcc896e3b96c468073aa7111b4d
+  filename: MANUAL DO SERVIDOR  ALTERAÇÃO DE REGIME DE TRABALH.docx
+  ext: .docx
+num_chunks: 1
+chunks_file: ../chunks/manual-do-servidor-alteracao-de-regime-de-trabalh-8ab81df4.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:25+00:00'

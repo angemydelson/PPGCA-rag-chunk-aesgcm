@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-consignacao-em-folha-de-pagame-87f18e0f
+source:
+  type: docx
+  size_bytes: 40125
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CONSIGNAÇÃO
+    EM FOLHA DE PAGAME.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  CONSIGNAÇÃO EM FOLHA
+    DE PAGAME.docx
+  sha256: 87f18e0fddb1e03911dbfdbcf8daa8e5cbd3acf500e8095f044476210dbe2de2
+  filename: MANUAL DO SERVIDOR  CONSIGNAÇÃO EM FOLHA DE PAGAME.docx
+  ext: .docx
+num_chunks: 13
+chunks_file: ../chunks/manual-do-servidor-consignacao-em-folha-de-pagame-87f18e0f.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

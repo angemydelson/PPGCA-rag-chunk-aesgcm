@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-nomeacao-para-cargo-de-direcao-acda4cd7
+source:
+  type: docx
+  size_bytes: 39176
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  NOMEAÇÃO PARA
+    CARGO DE DIREÇÃO .docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  NOMEAÇÃO PARA CARGO DE
+    DIREÇÃO .docx
+  sha256: acda4cd72103cd39911d4fd1853cfa8def7dafee08034430caf6665570ce324e
+  filename: MANUAL DE CHEFIAS  NOMEAÇÃO PARA CARGO DE DIREÇÃO .docx
+  ext: .docx
+num_chunks: 8
+chunks_file: ../chunks/manual-de-chefias-nomeacao-para-cargo-de-direcao-acda4cd7.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

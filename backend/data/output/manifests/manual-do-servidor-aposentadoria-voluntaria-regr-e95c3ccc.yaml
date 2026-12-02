@@ -1,0 +1,17 @@
+doc_id: manual-do-servidor-aposentadoria-voluntaria-regr-e95c3ccc
+source:
+  type: docx
+  size_bytes: 39596
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  APOSENTADORIA
+    VOLUNTÁRIA  REGR.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  APOSENTADORIA VOLUNTÁRIA  REGR.docx
+  sha256: e95c3ccc6fd541b0843ab847368d34d96201caed4d1ee20ea516e0f3602babe4
+  filename: MANUAL DO SERVIDOR  APOSENTADORIA VOLUNTÁRIA  REGR.docx
+  ext: .docx
+num_chunks: 10
+chunks_file: ../chunks/manual-do-servidor-aposentadoria-voluntaria-regr-e95c3ccc.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:26+00:00'

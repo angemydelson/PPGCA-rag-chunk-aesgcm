@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-designacao-para-funcao-comissio-c88b0162
+source:
+  type: docx
+  size_bytes: 38894
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  DESIGNAÇÃO PARA
+    FUNÇÃO COMISSIO.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  DESIGNAÇÃO PARA FUNÇÃO
+    COMISSIO.docx
+  sha256: c88b0162edb217f0f1923c5f39584465276e428a678c98d5dfaf6179bc71752a
+  filename: MANUAL DE CHEFIAS  DESIGNAÇÃO PARA FUNÇÃO COMISSIO.docx
+  ext: .docx
+num_chunks: 7
+chunks_file: ../chunks/manual-de-chefias-designacao-para-funcao-comissio-c88b0162.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:22+00:00'

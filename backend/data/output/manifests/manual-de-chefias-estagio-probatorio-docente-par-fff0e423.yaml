@@ -1,0 +1,17 @@
+doc_id: manual-de-chefias-estagio-probatorio-docente-par-fff0e423
+source:
+  type: docx
+  size_bytes: 39182
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ESTÁGIO PROBATÓRIO
+    DOCENTE  Par.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  ESTÁGIO PROBATÓRIO DOCENTE  Par.docx
+  sha256: fff0e42310f836e9cc416087b23cf62364b78665f50dc70ec81cd7ec3b2773e4
+  filename: MANUAL DE CHEFIAS  ESTÁGIO PROBATÓRIO DOCENTE  Par.docx
+  ext: .docx
+num_chunks: 10
+chunks_file: ../chunks/manual-de-chefias-estagio-probatorio-docente-par-fff0e423.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:23+00:00'

@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-estagio-probatorio-docente-pa-11edab39
+source:
+  type: docx
+  size_bytes: 39012
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ESTÁGIO PROBATÓRIO
+    DOCENTE  Pa.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ESTÁGIO PROBATÓRIO
+    DOCENTE  Pa.docx
+  sha256: 11edab3905fed08adf039fc123a82c29d1b56c3762844a23d33b37ab7bec20b4
+  filename: MANUAL DO SERVIDOR  ESTÁGIO PROBATÓRIO DOCENTE  Pa.docx
+  ext: .docx
+num_chunks: 8
+chunks_file: ../chunks/manual-do-servidor-estagio-probatorio-docente-pa-11edab39.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:27+00:00'

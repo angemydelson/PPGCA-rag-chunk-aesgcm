@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-estagio-probatorio-tae-para-ing-bc799d50
+source:
+  type: docx
+  size_bytes: 40944
+  source_path: Manual da Chefia/Manual da Chefia/Manual de Chefias  Estágio Probatório
+    TAE para ing.docx
+  path: Manual da Chefia/Manual da Chefia/Manual de Chefias  Estágio Probatório TAE
+    para ing.docx
+  sha256: bc799d506fd44aba4e94e6ec1d126c22bf505dc4e67273118d82ba14425f1199
+  filename: Manual de Chefias  Estágio Probatório TAE para ing.docx
+  ext: .docx
+num_chunks: 14
+chunks_file: ../chunks/manual-de-chefias-estagio-probatorio-tae-para-ing-bc799d50.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

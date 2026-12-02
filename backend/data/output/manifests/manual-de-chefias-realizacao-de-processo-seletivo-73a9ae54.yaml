@@ -1,0 +1,18 @@
+doc_id: manual-de-chefias-realizacao-de-processo-seletivo-73a9ae54
+source:
+  type: docx
+  size_bytes: 38240
+  source_path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  REALIZAÇÃO DE
+    PROCESSO SELETIVO.docx
+  path: Manual da Chefia/Manual da Chefia/MANUAL DE CHEFIAS  REALIZAÇÃO DE PROCESSO
+    SELETIVO.docx
+  sha256: 73a9ae5466e28f016c52c2def756ba73383c8f37b5e7ba2ddfdd281e727cc0a9
+  filename: MANUAL DE CHEFIAS  REALIZAÇÃO DE PROCESSO SELETIVO.docx
+  ext: .docx
+num_chunks: 5
+chunks_file: ../chunks/manual-de-chefias-realizacao-de-processo-seletivo-73a9ae54.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

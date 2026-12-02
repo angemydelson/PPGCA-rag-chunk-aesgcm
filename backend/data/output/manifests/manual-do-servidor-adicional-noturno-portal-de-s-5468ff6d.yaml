@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-adicional-noturno-portal-de-s-5468ff6d
+source:
+  type: docx
+  size_bytes: 38146
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ADICIONAL
+    NOTURNO  Portal de S.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ADICIONAL NOTURNO  Portal
+    de S.docx
+  sha256: 5468ff6d6054de65b55673d0c8f71bb2bdb27516598e9d0263ed528ae9490a8a
+  filename: MANUAL DO SERVIDOR  ADICIONAL NOTURNO  Portal de S.docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-do-servidor-adicional-noturno-portal-de-s-5468ff6d.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:25+00:00'

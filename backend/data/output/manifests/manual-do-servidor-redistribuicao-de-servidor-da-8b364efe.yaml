@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-redistribuicao-de-servidor-da-8b364efe
+source:
+  type: docx
+  size_bytes: 38318
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REDISTRIBUIÇÃO
+    DE  SERVIDOR DA.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REDISTRIBUIÇÃO DE  SERVIDOR
+    DA.docx
+  sha256: 8b364efe38796e6a725cdd27eee833e8a911ef27cda9985a6e0dd039a89d01ff
+  filename: MANUAL DO SERVIDOR  REDISTRIBUIÇÃO DE  SERVIDOR DA.docx
+  ext: .docx
+num_chunks: 5
+chunks_file: ../chunks/manual-do-servidor-redistribuicao-de-servidor-da-8b364efe.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:31+00:00'

@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-pagamento-de-exercicios-anteri-5d2ca5ee
+source:
+  type: docx
+  size_bytes: 38727
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PAGAMENTO
+    DE EXERCÍCIOS ANTERI.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  PAGAMENTO DE EXERCÍCIOS
+    ANTERI.docx
+  sha256: 5d2ca5ee8e7d8acb1b0426c3016cf65f5989a37c757f1ce9e5014450eca1e208
+  filename: MANUAL DO SERVIDOR  PAGAMENTO DE EXERCÍCIOS ANTERI.docx
+  ext: .docx
+num_chunks: 7
+chunks_file: ../chunks/manual-do-servidor-pagamento-de-exercicios-anteri-5d2ca5ee.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:29+00:00'

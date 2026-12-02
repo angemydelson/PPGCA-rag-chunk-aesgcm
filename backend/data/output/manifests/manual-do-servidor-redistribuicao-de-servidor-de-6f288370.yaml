@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-redistribuicao-de-servidor-de-6f288370
+source:
+  type: docx
+  size_bytes: 39454
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REDISTRIBUIÇÃO
+    DE SERVIDOR DE .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  REDISTRIBUIÇÃO DE
+    SERVIDOR DE .docx
+  sha256: 6f28837040b904d92d5c1474c299abd1dfb288ae1c83806a975c7e00e20e8e89
+  filename: MANUAL DO SERVIDOR  REDISTRIBUIÇÃO DE SERVIDOR DE .docx
+  ext: .docx
+num_chunks: 8
+chunks_file: ../chunks/manual-do-servidor-redistribuicao-de-servidor-de-6f288370.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:31+00:00'

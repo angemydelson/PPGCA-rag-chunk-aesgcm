@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-abono-de-permanencia-portal-d-b2d92602
+source:
+  type: docx
+  size_bytes: 37906
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ABONO DE
+    PERMANÊNCIA  Portal d.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  ABONO DE PERMANÊNCIA  Portal
+    d.docx
+  sha256: b2d9260240679a3842895fb6748788702c5c4db067fb791aaf37cdf179bb4ff8
+  filename: MANUAL DO SERVIDOR  ABONO DE PERMANÊNCIA  Portal d.docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-do-servidor-abono-de-permanencia-portal-d-b2d92602.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:24+00:00'

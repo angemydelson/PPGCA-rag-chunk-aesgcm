@@ -1,0 +1,17 @@
+doc_id: manual-do-servidor-indenizacao-de-transporte-por-941e39ab
+source:
+  type: docx
+  size_bytes: 38595
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  INDENIZAÇÃO
+    DE TRANSPORTE  Por.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  INDENIZAÇÃO DE TRANSPORTE  Por.docx
+  sha256: 941e39abbf8b93372238e68f40c5541a9bcc051d7eb94187a8ff5780e5906ba3
+  filename: MANUAL DO SERVIDOR  INDENIZAÇÃO DE TRANSPORTE  Por.docx
+  ext: .docx
+num_chunks: 6
+chunks_file: ../chunks/manual-do-servidor-indenizacao-de-transporte-por-941e39ab.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:28+00:00'

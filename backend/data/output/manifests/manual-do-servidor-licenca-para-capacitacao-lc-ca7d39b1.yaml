@@ -1,0 +1,17 @@
+doc_id: manual-do-servidor-licenca-para-capacitacao-lc-ca7d39b1
+source:
+  type: docx
+  size_bytes: 45377
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA PARA
+    CAPACITAÇÃO  LC  .docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  LICENÇA PARA CAPACITAÇÃO  LC  .docx
+  sha256: ca7d39b13da1fa739add51fe1730a54b6ac4261668b9907c219fddd7102886f4
+  filename: MANUAL DO SERVIDOR  LICENÇA PARA CAPACITAÇÃO  LC  .docx
+  ext: .docx
+num_chunks: 36
+chunks_file: ../chunks/manual-do-servidor-licenca-para-capacitacao-lc-ca7d39b1.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:28+00:00'

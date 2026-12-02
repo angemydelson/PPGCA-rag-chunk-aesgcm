@@ -1,0 +1,17 @@
+doc_id: manual-do-servidor-aposentadoria-compulsoria-por-65db8477
+source:
+  type: docx
+  size_bytes: 38918
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  APOSENTADORIA
+    COMPULSÓRIA  Por.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  APOSENTADORIA COMPULSÓRIA  Por.docx
+  sha256: 65db84773f8d2f2b94c6e51c2cdfa5442b490cc1f86b65fb13383b148222a98b
+  filename: MANUAL DO SERVIDOR  APOSENTADORIA COMPULSÓRIA  Por.docx
+  ext: .docx
+num_chunks: 7
+chunks_file: ../chunks/manual-do-servidor-aposentadoria-compulsoria-por-65db8477.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:25+00:00'

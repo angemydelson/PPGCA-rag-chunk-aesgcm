@@ -1,0 +1,18 @@
+doc_id: manual-do-servidor-vacancia-por-exoneracao-de-car-a4d972d8
+source:
+  type: docx
+  size_bytes: 38145
+  source_path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  VACÂNCIA
+    POR EXONERAÇÃO DE CAR.docx
+  path: Manual do Servidor/Manual do Servidor/MANUAL DO SERVIDOR  VACÂNCIA POR EXONERAÇÃO
+    DE CAR.docx
+  sha256: a4d972d856bbfc916a0bc99ab0891d8ba53c330c60e7a5d0e26fbe08ef4f2530
+  filename: MANUAL DO SERVIDOR  VACÂNCIA POR EXONERAÇÃO DE CAR.docx
+  ext: .docx
+num_chunks: 4
+chunks_file: ../chunks/manual-do-servidor-vacancia-por-exoneracao-de-car-a4d972d8.jsonl
+chunking:
+  max_tokens: 400
+  overlap: 80
+  min_chunk_chars: 200
+processed_at: '2026-07-20T13:42:31+00:00'
